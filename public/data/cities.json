@@ -1,0 +1,3074 @@
+{
+  "cities": [
+    {
+      "id": "pno",
+      "name": "Paris Gare du Nord",
+      "code": "PNO",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · Intercités · TER · 106 600 voy./j",
+      "ixpNets": 260,
+      "lat": 48.8809,
+      "lon": 2.3553,
+      "graphNodeId": 0
+    },
+    {
+      "id": "ply",
+      "name": "Paris Gare de Lyon",
+      "code": "PLY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "lyria",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TGV Lyria · Intercités · TER · 116 000 voy./j",
+      "ixpNets": 283,
+      "lat": 48.8443,
+      "lon": 2.3735,
+      "graphNodeId": 1
+    },
+    {
+      "id": "pmp",
+      "name": "Paris Montparnasse",
+      "code": "PMP",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 125 500 voy./j",
+      "ixpNets": 306,
+      "lat": 48.8412,
+      "lon": 2.3205,
+      "graphNodeId": 2
+    },
+    {
+      "id": "pes",
+      "name": "Paris Gare de l'Est",
+      "code": "PES",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 134 900 voy./j",
+      "ixpNets": 329,
+      "lat": 48.8768,
+      "lon": 2.3593,
+      "graphNodeId": 3
+    },
+    {
+      "id": "psl",
+      "name": "Paris Saint-Lazare",
+      "code": "PSL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 144 300 voy./j",
+      "ixpNets": 352,
+      "lat": 48.8762,
+      "lon": 2.3253,
+      "graphNodeId": 4
+    },
+    {
+      "id": "paz",
+      "name": "Paris Austerlitz",
+      "code": "PAZ",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 153 800 voy./j",
+      "ixpNets": 375,
+      "lat": 48.8422,
+      "lon": 2.3659,
+      "graphNodeId": 5
+    },
+    {
+      "id": "mlv",
+      "name": "Marne-la-Vallée Chessy",
+      "code": "MLV",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · 163 200 voy./j",
+      "ixpNets": 398,
+      "lat": 48.8698,
+      "lon": 2.7828,
+      "graphNodeId": 6
+    },
+    {
+      "id": "cdg",
+      "name": "Aéroport CDG 2 TGV",
+      "code": "CDG",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · 172 600 voy./j",
+      "ixpNets": 421,
+      "lat": 49.0047,
+      "lon": 2.5708,
+      "graphNodeId": 7
+    },
+    {
+      "id": "msy",
+      "name": "Massy TGV",
+      "code": "MSY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · 182 000 voy./j",
+      "ixpNets": 444,
+      "lat": 48.7258,
+      "lon": 2.2612,
+      "graphNodeId": 8
+    },
+    {
+      "id": "lpd",
+      "name": "Lyon Part-Dieu",
+      "code": "LPD",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "lyria",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TGV Lyria · Intercités · TER · 191 500 voy./j",
+      "ixpNets": 467,
+      "lat": 45.7606,
+      "lon": 4.8594,
+      "graphNodeId": 9
+    },
+    {
+      "id": "lpe",
+      "name": "Lyon Perrache",
+      "code": "LPE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 33 900 voy./j",
+      "ixpNets": 121,
+      "lat": 45.7485,
+      "lon": 4.8257,
+      "graphNodeId": 10
+    },
+    {
+      "id": "msc",
+      "name": "Marseille Saint-Charles",
+      "code": "MSC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 210 300 voy./j",
+      "ixpNets": 513,
+      "lat": 43.3028,
+      "lon": 5.3806,
+      "graphNodeId": 11
+    },
+    {
+      "id": "bdx",
+      "name": "Bordeaux Saint-Jean",
+      "code": "BDX",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 113 200 voy./j",
+      "ixpNets": 276,
+      "lat": 44.8258,
+      "lon": -0.5561,
+      "graphNodeId": 12
+    },
+    {
+      "id": "lil",
+      "name": "Lille Europe",
+      "code": "LIL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · 122 600 voy./j",
+      "ixpNets": 299,
+      "lat": 50.6394,
+      "lon": 3.0752,
+      "graphNodeId": 13
+    },
+    {
+      "id": "llf",
+      "name": "Lille Flandres",
+      "code": "LLF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 132 000 voy./j",
+      "ixpNets": 322,
+      "lat": 50.6366,
+      "lon": 3.0699,
+      "graphNodeId": 14
+    },
+    {
+      "id": "sxb",
+      "name": "Strasbourg",
+      "code": "SXB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 141 500 voy./j",
+      "ixpNets": 345,
+      "lat": 48.585,
+      "lon": 7.7345,
+      "graphNodeId": 15
+    },
+    {
+      "id": "rns",
+      "name": "Rennes",
+      "code": "RNS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 150 900 voy./j",
+      "ixpNets": 368,
+      "lat": 48.1033,
+      "lon": -1.6724,
+      "graphNodeId": 16
+    },
+    {
+      "id": "nte",
+      "name": "Nantes",
+      "code": "NTE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 160 300 voy./j",
+      "ixpNets": 391,
+      "lat": 47.2173,
+      "lon": -1.5419,
+      "graphNodeId": 17
+    },
+    {
+      "id": "tls",
+      "name": "Toulouse Matabiau",
+      "code": "TLS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 169 700 voy./j",
+      "ixpNets": 414,
+      "lat": 43.6112,
+      "lon": 1.4536,
+      "graphNodeId": 18
+    },
+    {
+      "id": "nce",
+      "name": "Nice-Ville",
+      "code": "NCE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 179 200 voy./j",
+      "ixpNets": 437,
+      "lat": 43.7045,
+      "lon": 7.2619,
+      "graphNodeId": 19
+    },
+    {
+      "id": "mtp",
+      "name": "Montpellier Saint-Roch",
+      "code": "MTP",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 188 600 voy./j",
+      "ixpNets": 460,
+      "lat": 43.6047,
+      "lon": 3.8807,
+      "graphNodeId": 20
+    },
+    {
+      "id": "djn",
+      "name": "Dijon-Ville",
+      "code": "DJN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · Intercités · TER · 198 000 voy./j",
+      "ixpNets": 483,
+      "lat": 47.3234,
+      "lon": 5.0272,
+      "graphNodeId": 21
+    },
+    {
+      "id": "vla",
+      "name": "Valence TGV",
+      "code": "VLA",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 25 500 voy./j",
+      "ixpNets": 91,
+      "lat": 44.9914,
+      "lon": 4.9786,
+      "graphNodeId": 22
+    },
+    {
+      "id": "avg",
+      "name": "Avignon TGV",
+      "code": "AVG",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 30 200 voy./j",
+      "ixpNets": 108,
+      "lat": 43.9216,
+      "lon": 4.786,
+      "graphNodeId": 23
+    },
+    {
+      "id": "aix",
+      "name": "Aix-en-Provence TGV",
+      "code": "AIX",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · 35 000 voy./j",
+      "ixpNets": 125,
+      "lat": 43.4552,
+      "lon": 5.3175,
+      "graphNodeId": 24
+    },
+    {
+      "id": "tlon",
+      "name": "Toulon",
+      "code": "TLO",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 39 800 voy./j",
+      "ixpNets": 142,
+      "lat": 43.1283,
+      "lon": 5.9294,
+      "graphNodeId": 25
+    },
+    {
+      "id": "can",
+      "name": "Cannes",
+      "code": "CAN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 44 500 voy./j",
+      "ixpNets": 159,
+      "lat": 43.5539,
+      "lon": 7.0197,
+      "graphNodeId": 26
+    },
+    {
+      "id": "nim",
+      "name": "Nîmes",
+      "code": "NIM",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 49 300 voy./j",
+      "ixpNets": 176,
+      "lat": 43.8323,
+      "lon": 4.3658,
+      "graphNodeId": 27
+    },
+    {
+      "id": "bzr",
+      "name": "Béziers",
+      "code": "BZR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 21 300 voy./j",
+      "ixpNets": 76,
+      "lat": 43.3364,
+      "lon": 3.2189,
+      "graphNodeId": 28
+    },
+    {
+      "id": "nar",
+      "name": "Narbonne",
+      "code": "NAR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 26 000 voy./j",
+      "ixpNets": 93,
+      "lat": 43.1904,
+      "lon": 3.0058,
+      "graphNodeId": 29
+    },
+    {
+      "id": "pgf",
+      "name": "Perpignan",
+      "code": "PGF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 30 800 voy./j",
+      "ixpNets": 110,
+      "lat": 42.6961,
+      "lon": 2.8794,
+      "graphNodeId": 30
+    },
+    {
+      "id": "gnb",
+      "name": "Grenoble",
+      "code": "GNB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 185 700 voy./j",
+      "ixpNets": 453,
+      "lat": 45.1915,
+      "lon": 5.7145,
+      "graphNodeId": 31
+    },
+    {
+      "id": "cmf",
+      "name": "Chambéry - Challes-les-Eaux",
+      "code": "CMF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 40 300 voy./j",
+      "ixpNets": 144,
+      "lat": 45.5711,
+      "lon": 5.9197,
+      "graphNodeId": 32
+    },
+    {
+      "id": "any",
+      "name": "Annecy",
+      "code": "ANY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 45 100 voy./j",
+      "ixpNets": 161,
+      "lat": 45.9022,
+      "lon": 6.1219,
+      "graphNodeId": 33
+    },
+    {
+      "id": "ste",
+      "name": "Saint-Étienne Châteaucreux",
+      "code": "STE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 49 800 voy./j",
+      "ixpNets": 178,
+      "lat": 45.4436,
+      "lon": 4.4003,
+      "graphNodeId": 34
+    },
+    {
+      "id": "spc",
+      "name": "Saint-Pierre-des-Corps",
+      "code": "SPC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 116 900 voy./j",
+      "ixpNets": 285,
+      "lat": 47.3861,
+      "lon": 0.7236,
+      "graphNodeId": 35
+    },
+    {
+      "id": "pis",
+      "name": "Poitiers",
+      "code": "PIS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 26 600 voy./j",
+      "ixpNets": 95,
+      "lat": 46.5821,
+      "lon": 0.3335,
+      "graphNodeId": 36
+    },
+    {
+      "id": "ang",
+      "name": "Angoulême",
+      "code": "ANG",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 31 400 voy./j",
+      "ixpNets": 112,
+      "lat": 45.6534,
+      "lon": 0.1669,
+      "graphNodeId": 37
+    },
+    {
+      "id": "lrh",
+      "name": "La Rochelle-Ville",
+      "code": "LRH",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 36 100 voy./j",
+      "ixpNets": 129,
+      "lat": 46.1525,
+      "lon": -1.145,
+      "graphNodeId": 38
+    },
+    {
+      "id": "arc",
+      "name": "Arcachon",
+      "code": "ARC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 40 900 voy./j",
+      "ixpNets": 146,
+      "lat": 44.6592,
+      "lon": -1.1653,
+      "graphNodeId": 39
+    },
+    {
+      "id": "dax",
+      "name": "Dax",
+      "code": "DAX",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 45 600 voy./j",
+      "ixpNets": 163,
+      "lat": 43.7189,
+      "lon": -1.0497,
+      "graphNodeId": 40
+    },
+    {
+      "id": "bay",
+      "name": "Bayonne",
+      "code": "BAY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 50 400 voy./j",
+      "ixpNets": 180,
+      "lat": 43.4967,
+      "lon": -1.4703,
+      "graphNodeId": 41
+    },
+    {
+      "id": "biq",
+      "name": "Biarritz",
+      "code": "BIQ",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 22 400 voy./j",
+      "ixpNets": 80,
+      "lat": 43.4594,
+      "lon": -1.5458,
+      "graphNodeId": 42
+    },
+    {
+      "id": "hdy",
+      "name": "Hendaye",
+      "code": "HDY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 27 200 voy./j",
+      "ixpNets": 97,
+      "lat": 43.3531,
+      "lon": -1.7822,
+      "graphNodeId": 43
+    },
+    {
+      "id": "pau",
+      "name": "Pau",
+      "code": "PAU",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 31 900 voy./j",
+      "ixpNets": 114,
+      "lat": 43.2917,
+      "lon": -0.3694,
+      "graphNodeId": 44
+    },
+    {
+      "id": "lms",
+      "name": "Le Mans",
+      "code": "LMS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 211 200 voy./j",
+      "ixpNets": 515,
+      "lat": 47.9956,
+      "lon": 0.1925,
+      "graphNodeId": 45
+    },
+    {
+      "id": "ags",
+      "name": "Angers Saint-Laud",
+      "code": "AGS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 41 400 voy./j",
+      "ixpNets": 148,
+      "lat": 47.4647,
+      "lon": -0.5564,
+      "graphNodeId": 46
+    },
+    {
+      "id": "bes",
+      "name": "Brest",
+      "code": "BES",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 46 200 voy./j",
+      "ixpNets": 165,
+      "lat": 48.3878,
+      "lon": -4.4803,
+      "graphNodeId": 47
+    },
+    {
+      "id": "qpr",
+      "name": "Quimper",
+      "code": "QPR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 51 000 voy./j",
+      "ixpNets": 182,
+      "lat": 47.9944,
+      "lon": -4.0922,
+      "graphNodeId": 48
+    },
+    {
+      "id": "vne",
+      "name": "Vannes",
+      "code": "VNE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 23 000 voy./j",
+      "ixpNets": 82,
+      "lat": 47.6653,
+      "lon": -2.7525,
+      "graphNodeId": 49
+    },
+    {
+      "id": "lrt",
+      "name": "Lorient",
+      "code": "LRT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 27 700 voy./j",
+      "ixpNets": 99,
+      "lat": 47.7556,
+      "lon": -3.3661,
+      "graphNodeId": 50
+    },
+    {
+      "id": "sml",
+      "name": "Saint-Malo",
+      "code": "SML",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 32 500 voy./j",
+      "ixpNets": 116,
+      "lat": 48.6472,
+      "lon": -2.0039,
+      "graphNodeId": 51
+    },
+    {
+      "id": "rms",
+      "name": "Champagne-Ardenne TGV",
+      "code": "RMS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 37 200 voy./j",
+      "ixpNets": 133,
+      "lat": 49.2147,
+      "lon": 3.9945,
+      "graphNodeId": 52
+    },
+    {
+      "id": "mtz",
+      "name": "Metz-Ville",
+      "code": "MTZ",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 180 000 voy./j",
+      "ixpNets": 439,
+      "lat": 49.1094,
+      "lon": 6.1772,
+      "graphNodeId": 53
+    },
+    {
+      "id": "ncy",
+      "name": "Nancy-Ville",
+      "code": "NCY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 189 400 voy./j",
+      "ixpNets": 462,
+      "lat": 48.6897,
+      "lon": 6.1744,
+      "graphNodeId": 54
+    },
+    {
+      "id": "clm",
+      "name": "Colmar",
+      "code": "CLM",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 51 500 voy./j",
+      "ixpNets": 184,
+      "lat": 48.0725,
+      "lon": 7.3469,
+      "graphNodeId": 55
+    },
+    {
+      "id": "mlh",
+      "name": "Mulhouse-Ville",
+      "code": "MLH",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 208 300 voy./j",
+      "ixpNets": 508,
+      "lat": 47.7425,
+      "lon": 7.3431,
+      "graphNodeId": 56
+    },
+    {
+      "id": "bsn",
+      "name": "Besançon Franche-Comté TGV",
+      "code": "BSN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · 28 300 voy./j",
+      "ixpNets": 101,
+      "lat": 47.3072,
+      "lon": 5.9536,
+      "graphNodeId": 57
+    },
+    {
+      "id": "blf",
+      "name": "Belfort-Montbéliard TGV",
+      "code": "BLF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 33 000 voy./j",
+      "ixpNets": 118,
+      "lat": 47.5853,
+      "lon": 6.8964,
+      "graphNodeId": 58
+    },
+    {
+      "id": "arr",
+      "name": "Arras",
+      "code": "ARR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 37 800 voy./j",
+      "ixpNets": 135,
+      "lat": 50.2869,
+      "lon": 2.7814,
+      "graphNodeId": 59
+    },
+    {
+      "id": "ami",
+      "name": "Amiens",
+      "code": "AMI",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 42 600 voy./j",
+      "ixpNets": 152,
+      "lat": 49.8906,
+      "lon": 2.3081,
+      "graphNodeId": 60
+    },
+    {
+      "id": "cal",
+      "name": "Calais-Fréthun",
+      "code": "CAL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 47 300 voy./j",
+      "ixpNets": 169,
+      "lat": 50.9019,
+      "lon": 1.8119,
+      "graphNodeId": 61
+    },
+    {
+      "id": "dkk",
+      "name": "Dunkerque",
+      "code": "DKK",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 19 300 voy./j",
+      "ixpNets": 69,
+      "lat": 51.0306,
+      "lon": 2.3686,
+      "graphNodeId": 62
+    },
+    {
+      "id": "rou",
+      "name": "Rouen Rive-Droite",
+      "code": "ROU",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 167 700 voy./j",
+      "ixpNets": 409,
+      "lat": 49.4488,
+      "lon": 1.0942,
+      "graphNodeId": 63
+    },
+    {
+      "id": "lhv",
+      "name": "Le Havre",
+      "code": "LHV",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 19 600 voy./j",
+      "ixpNets": 103,
+      "lat": 49.4926,
+      "lon": 0.1251,
+      "graphNodeId": 64
+    },
+    {
+      "id": "cae",
+      "name": "Caen",
+      "code": "CAE",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 186 600 voy./j",
+      "ixpNets": 455,
+      "lat": 49.1764,
+      "lon": -0.3475,
+      "graphNodeId": 65
+    },
+    {
+      "id": "chb",
+      "name": "Cherbourg",
+      "code": "CHB",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 26 000 voy./j",
+      "ixpNets": 137,
+      "lat": 49.6336,
+      "lon": -1.6214,
+      "graphNodeId": 66
+    },
+    {
+      "id": "orp",
+      "name": "Les Aubrais - Orléans",
+      "code": "ORP",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 43 100 voy./j",
+      "ixpNets": 154,
+      "lat": 47.9267,
+      "lon": 1.9069,
+      "graphNodeId": 67
+    },
+    {
+      "id": "brg",
+      "name": "Bourges",
+      "code": "BRG",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 47 900 voy./j",
+      "ixpNets": 171,
+      "lat": 47.0942,
+      "lon": 2.3944,
+      "graphNodeId": 68
+    },
+    {
+      "id": "nvs",
+      "name": "Nevers",
+      "code": "NVS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 19 900 voy./j",
+      "ixpNets": 71,
+      "lat": 46.9872,
+      "lon": 3.1506,
+      "graphNodeId": 69
+    },
+    {
+      "id": "lim",
+      "name": "Limoges Bénédictins",
+      "code": "LIM",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 127 100 voy./j",
+      "ixpNets": 310,
+      "lat": 45.8362,
+      "lon": 1.2676,
+      "graphNodeId": 70
+    },
+    {
+      "id": "cfe",
+      "name": "Clermont-Ferrand",
+      "code": "CFE",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 136 500 voy./j",
+      "ixpNets": 333,
+      "lat": 45.7789,
+      "lon": 3.1006,
+      "graphNodeId": 71
+    },
+    {
+      "id": "lon",
+      "name": "London St Pancras",
+      "code": "LON",
+      "country": "UK",
+      "brands": [
+        "eurostar"
+      ],
+      "isHighSpeed": true,
+      "ixp": "Eurostar · 146 000 voy./j",
+      "ixpNets": 356,
+      "lat": 51.5315,
+      "lon": -0.1261,
+      "graphNodeId": 72
+    },
+    {
+      "id": "bru",
+      "name": "Bruxelles-Midi",
+      "code": "BRU",
+      "country": "BE",
+      "brands": [
+        "tgv_inoui",
+        "eurostar"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Eurostar · 155 400 voy./j",
+      "ixpNets": 379,
+      "lat": 50.8357,
+      "lon": 4.3365,
+      "graphNodeId": 73
+    },
+    {
+      "id": "rtd",
+      "name": "Rotterdam Centraal",
+      "code": "RTD",
+      "country": "NL",
+      "brands": [
+        "tgv_inoui",
+        "eurostar"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Eurostar · 164 800 voy./j",
+      "ixpNets": 402,
+      "lat": 51.9244,
+      "lon": 4.4689,
+      "graphNodeId": 74
+    },
+    {
+      "id": "ams",
+      "name": "Amsterdam Centraal",
+      "code": "AMS",
+      "country": "NL",
+      "brands": [
+        "tgv_inoui",
+        "eurostar"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Eurostar · 174 300 voy./j",
+      "ixpNets": 425,
+      "lat": 52.3791,
+      "lon": 4.9003,
+      "graphNodeId": 75
+    },
+    {
+      "id": "gva",
+      "name": "Genève Cornavin",
+      "code": "GVA",
+      "country": "CH",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 183 700 voy./j",
+      "ixpNets": 448,
+      "lat": 46.2102,
+      "lon": 6.1424,
+      "graphNodeId": 76
+    },
+    {
+      "id": "lsn",
+      "name": "Lausanne",
+      "code": "LSN",
+      "country": "CH",
+      "brands": [
+        "lyria"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV Lyria · 193 100 voy./j",
+      "ixpNets": 471,
+      "lat": 46.5168,
+      "lon": 6.6291,
+      "graphNodeId": 77
+    },
+    {
+      "id": "bsl",
+      "name": "Bâle CFF",
+      "code": "BSL",
+      "country": "CH",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 202 500 voy./j",
+      "ixpNets": 494,
+      "lat": 47.5476,
+      "lon": 7.5896,
+      "graphNodeId": 78
+    },
+    {
+      "id": "zrh",
+      "name": "Zürich HB",
+      "code": "ZRH",
+      "country": "CH",
+      "brands": [
+        "tgv_inoui",
+        "lyria"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · 212 000 voy./j",
+      "ixpNets": 517,
+      "lat": 47.3779,
+      "lon": 8.5403,
+      "graphNodeId": 79
+    },
+    {
+      "id": "lux",
+      "name": "Luxembourg",
+      "code": "LUX",
+      "country": "LU",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 114 800 voy./j",
+      "ixpNets": 280,
+      "lat": 49.6,
+      "lon": 6.1342,
+      "graphNodeId": 80
+    },
+    {
+      "id": "aja",
+      "name": "Ajaccio",
+      "code": "AJA",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 30 000 voy./j",
+      "ixpNets": 158,
+      "lat": 41.9267,
+      "lon": 8.7386,
+      "graphNodeId": 81
+    },
+    {
+      "id": "bia",
+      "name": "Bastia",
+      "code": "BIA",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 33 300 voy./j",
+      "ixpNets": 175,
+      "lat": 42.7003,
+      "lon": 9.4481,
+      "graphNodeId": 82
+    },
+    {
+      "id": "alb",
+      "name": "Albi-Ville",
+      "code": "ALB",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 14 300 voy./j",
+      "ixpNets": 75,
+      "lat": 43.9222,
+      "lon": 2.1389,
+      "graphNodeId": 83
+    },
+    {
+      "id": "rdz",
+      "name": "Rodez",
+      "code": "RDZ",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 17 500 voy./j",
+      "ixpNets": 92,
+      "lat": 44.3628,
+      "lon": 2.5786,
+      "graphNodeId": 84
+    },
+    {
+      "id": "aur",
+      "name": "Aurillac",
+      "code": "AUR",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 20 700 voy./j",
+      "ixpNets": 109,
+      "lat": 44.9206,
+      "lon": 2.4358,
+      "graphNodeId": 85
+    },
+    {
+      "id": "bve",
+      "name": "Brive-la-Gaillarde",
+      "code": "BVE",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 23 900 voy./j",
+      "ixpNets": 126,
+      "lat": 45.1522,
+      "lon": 1.5289,
+      "graphNodeId": 86
+    },
+    {
+      "id": "pgx",
+      "name": "Périgueux",
+      "code": "PGX",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 27 200 voy./j",
+      "ixpNets": 143,
+      "lat": 45.1872,
+      "lon": 0.7078,
+      "graphNodeId": 87
+    },
+    {
+      "id": "agf",
+      "name": "Agen",
+      "code": "AGF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 44 800 voy./j",
+      "ixpNets": 160,
+      "lat": 44.2081,
+      "lon": 0.6208,
+      "graphNodeId": 88
+    },
+    {
+      "id": "mdm",
+      "name": "Mont-de-Marsan",
+      "code": "MDM",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 49 600 voy./j",
+      "ixpNets": 177,
+      "lat": 43.8894,
+      "lon": -0.5067,
+      "graphNodeId": 89
+    },
+    {
+      "id": "tbf",
+      "name": "Tarbes",
+      "code": "TBF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 21 600 voy./j",
+      "ixpNets": 77,
+      "lat": 43.2403,
+      "lon": 0.0689,
+      "graphNodeId": 90
+    },
+    {
+      "id": "fox",
+      "name": "Foix",
+      "code": "FOX",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 26 300 voy./j",
+      "ixpNets": 94,
+      "lat": 42.9694,
+      "lon": 1.6078,
+      "graphNodeId": 91
+    },
+    {
+      "id": "ccf",
+      "name": "Carcassonne",
+      "code": "CCF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 31 100 voy./j",
+      "ixpNets": 111,
+      "lat": 43.2181,
+      "lon": 2.3519,
+      "graphNodeId": 92
+    },
+    {
+      "id": "set",
+      "name": "Sète",
+      "code": "SET",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 35 800 voy./j",
+      "ixpNets": 128,
+      "lat": 43.4128,
+      "lon": 3.6967,
+      "graphNodeId": 93
+    },
+    {
+      "id": "als",
+      "name": "Alès",
+      "code": "ALS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 40 600 voy./j",
+      "ixpNets": 145,
+      "lat": 44.1281,
+      "lon": 4.0858,
+      "graphNodeId": 94
+    },
+    {
+      "id": "men",
+      "name": "Mende",
+      "code": "MEN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 45 400 voy./j",
+      "ixpNets": 162,
+      "lat": 44.5219,
+      "lon": 3.5019,
+      "graphNodeId": 95
+    },
+    {
+      "id": "lpy",
+      "name": "Le Puy-en-Velay",
+      "code": "LPY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 50 100 voy./j",
+      "ixpNets": 179,
+      "lat": 45.0428,
+      "lon": 3.8925,
+      "graphNodeId": 96
+    },
+    {
+      "id": "mlu",
+      "name": "Montluçon-Ville",
+      "code": "MLU",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 15 000 voy./j",
+      "ixpNets": 79,
+      "lat": 46.3397,
+      "lon": 2.5964,
+      "graphNodeId": 97
+    },
+    {
+      "id": "mou",
+      "name": "Moulins-sur-Allier",
+      "code": "MOU",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 26 900 voy./j",
+      "ixpNets": 96,
+      "lat": 46.5614,
+      "lon": 3.3389,
+      "graphNodeId": 98
+    },
+    {
+      "id": "vhy",
+      "name": "Vichy",
+      "code": "VHY",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 21 500 voy./j",
+      "ixpNets": 113,
+      "lat": 46.1269,
+      "lon": 3.4303,
+      "graphNodeId": 99
+    },
+    {
+      "id": "rne",
+      "name": "Roanne",
+      "code": "RNE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 36 400 voy./j",
+      "ixpNets": 130,
+      "lat": 46.0403,
+      "lon": 4.0631,
+      "graphNodeId": 100
+    },
+    {
+      "id": "mac",
+      "name": "Mâcon-Ville",
+      "code": "MAC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 41 200 voy./j",
+      "ixpNets": 147,
+      "lat": 46.3025,
+      "lon": 4.8256,
+      "graphNodeId": 101
+    },
+    {
+      "id": "chs",
+      "name": "Chalon-sur-Saône",
+      "code": "CHS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 45 900 voy./j",
+      "ixpNets": 164,
+      "lat": 46.7808,
+      "lon": 4.8431,
+      "graphNodeId": 102
+    },
+    {
+      "id": "beb",
+      "name": "Bourg-en-Bresse",
+      "code": "BEB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 50 700 voy./j",
+      "ixpNets": 181,
+      "lat": 46.1994,
+      "lon": 5.2147,
+      "graphNodeId": 103
+    },
+    {
+      "id": "blg",
+      "name": "Bellegarde",
+      "code": "BLG",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 22 700 voy./j",
+      "ixpNets": 81,
+      "lat": 46.1103,
+      "lon": 5.8247,
+      "graphNodeId": 104
+    },
+    {
+      "id": "evi",
+      "name": "Évian-les-Bains",
+      "code": "EVI",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 27 400 voy./j",
+      "ixpNets": 98,
+      "lat": 46.3983,
+      "lon": 6.5781,
+      "graphNodeId": 105
+    },
+    {
+      "id": "thn",
+      "name": "Thonon-les-Bains",
+      "code": "THN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "lyria",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TGV Lyria · TER · 32 200 voy./j",
+      "ixpNets": 115,
+      "lat": 46.3686,
+      "lon": 6.4819,
+      "graphNodeId": 106
+    },
+    {
+      "id": "sgf",
+      "name": "Saint-Gervais-les-Bains-Le Fayet",
+      "code": "SGF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 37 000 voy./j",
+      "ixpNets": 132,
+      "lat": 45.9064,
+      "lon": 6.7014,
+      "graphNodeId": 107
+    },
+    {
+      "id": "bsm",
+      "name": "Bourg-Saint-Maurice",
+      "code": "BSM",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 41 700 voy./j",
+      "ixpNets": 149,
+      "lat": 45.6192,
+      "lon": 6.7717,
+      "graphNodeId": 108
+    },
+    {
+      "id": "mod",
+      "name": "Modane",
+      "code": "MOD",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "eurostar",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Eurostar · TER · 46 500 voy./j",
+      "ixpNets": 166,
+      "lat": 45.1936,
+      "lon": 6.6589,
+      "graphNodeId": 109
+    },
+    {
+      "id": "gap",
+      "name": "Gap",
+      "code": "GAP",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 51 200 voy./j",
+      "ixpNets": 183,
+      "lat": 44.5633,
+      "lon": 6.0856,
+      "graphNodeId": 110
+    },
+    {
+      "id": "brc",
+      "name": "Briançon",
+      "code": "BRC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 23 200 voy./j",
+      "ixpNets": 83,
+      "lat": 44.8894,
+      "lon": 6.6331,
+      "graphNodeId": 111
+    },
+    {
+      "id": "val",
+      "name": "Valence-Ville",
+      "code": "VAL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 28 000 voy./j",
+      "ixpNets": 100,
+      "lat": 44.9281,
+      "lon": 4.8925,
+      "graphNodeId": 112
+    },
+    {
+      "id": "mtl",
+      "name": "Montélimar",
+      "code": "MTL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 32 800 voy./j",
+      "ixpNets": 117,
+      "lat": 44.5586,
+      "lon": 4.7444,
+      "graphNodeId": 113
+    },
+    {
+      "id": "ora",
+      "name": "Orange",
+      "code": "ORA",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 37 500 voy./j",
+      "ixpNets": 134,
+      "lat": 44.1375,
+      "lon": 4.8194,
+      "graphNodeId": 114
+    },
+    {
+      "id": "arl",
+      "name": "Arles",
+      "code": "ARL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 42 300 voy./j",
+      "ixpNets": 151,
+      "lat": 43.685,
+      "lon": 4.6322,
+      "graphNodeId": 115
+    },
+    {
+      "id": "sal",
+      "name": "Salon-de-Provence",
+      "code": "SAL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 47 000 voy./j",
+      "ixpNets": 168,
+      "lat": 43.6406,
+      "lon": 5.0886,
+      "graphNodeId": 116
+    },
+    {
+      "id": "aiv",
+      "name": "Aix-en-Provence Centre",
+      "code": "AIV",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 12 900 voy./j",
+      "ixpNets": 68,
+      "lat": 43.5228,
+      "lon": 5.4453,
+      "graphNodeId": 117
+    },
+    {
+      "id": "hye",
+      "name": "Hyères",
+      "code": "HYE",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 23 800 voy./j",
+      "ixpNets": 85,
+      "lat": 43.1089,
+      "lon": 6.1244,
+      "graphNodeId": 118
+    },
+    {
+      "id": "srf",
+      "name": "Saint-Raphaël-Valescure",
+      "code": "SRF",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 28 600 voy./j",
+      "ixpNets": 102,
+      "lat": 43.4239,
+      "lon": 6.7692,
+      "graphNodeId": 119
+    },
+    {
+      "id": "ant",
+      "name": "Antibes",
+      "code": "ANT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 33 300 voy./j",
+      "ixpNets": 119,
+      "lat": 43.5858,
+      "lon": 7.1197,
+      "graphNodeId": 120
+    },
+    {
+      "id": "mnt",
+      "name": "Menton",
+      "code": "MNT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · Intercités · TER · 38 100 voy./j",
+      "ixpNets": 136,
+      "lat": 43.7744,
+      "lon": 7.4931,
+      "graphNodeId": 121
+    },
+    {
+      "id": "nit",
+      "name": "Niort",
+      "code": "NIT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 42 800 voy./j",
+      "ixpNets": 153,
+      "lat": 46.3194,
+      "lon": -0.4547,
+      "graphNodeId": 122
+    },
+    {
+      "id": "snt",
+      "name": "Saintes",
+      "code": "SNT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 47 600 voy./j",
+      "ixpNets": 170,
+      "lat": 45.7486,
+      "lon": -0.6175,
+      "graphNodeId": 123
+    },
+    {
+      "id": "roy",
+      "name": "Royan",
+      "code": "ROY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 19 600 voy./j",
+      "ixpNets": 70,
+      "lat": 45.6269,
+      "lon": -1.0161,
+      "graphNodeId": 124
+    },
+    {
+      "id": "cht",
+      "name": "Châtellerault",
+      "code": "CHT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 24 400 voy./j",
+      "ixpNets": 87,
+      "lat": 46.8147,
+      "lon": 0.5489,
+      "graphNodeId": 125
+    },
+    {
+      "id": "blo",
+      "name": "Blois - Chambord",
+      "code": "BLO",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 29 100 voy./j",
+      "ixpNets": 104,
+      "lat": 47.5858,
+      "lon": 1.3247,
+      "graphNodeId": 126
+    },
+    {
+      "id": "vdm",
+      "name": "Vendôme - Villiers-sur-Loir TGV",
+      "code": "VDM",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 33 900 voy./j",
+      "ixpNets": 121,
+      "lat": 47.7917,
+      "lon": 0.9964,
+      "graphNodeId": 127
+    },
+    {
+      "id": "chr",
+      "name": "Chartres",
+      "code": "CHR",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 26 200 voy./j",
+      "ixpNets": 138,
+      "lat": 48.4483,
+      "lon": 1.4814,
+      "graphNodeId": 128
+    },
+    {
+      "id": "drx",
+      "name": "Dreux",
+      "code": "DRX",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 29 500 voy./j",
+      "ixpNets": 155,
+      "lat": 48.7314,
+      "lon": 1.3703,
+      "graphNodeId": 129
+    },
+    {
+      "id": "evx",
+      "name": "Évreux Normandie",
+      "code": "EVX",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 32 700 voy./j",
+      "ixpNets": 172,
+      "lat": 49.0186,
+      "lon": 1.1494,
+      "graphNodeId": 130
+    },
+    {
+      "id": "lsx",
+      "name": "Lisieux",
+      "code": "LSX",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 13 700 voy./j",
+      "ixpNets": 72,
+      "lat": 49.1375,
+      "lon": 0.2314,
+      "graphNodeId": 131
+    },
+    {
+      "id": "dvl",
+      "name": "Trouville-Deauville",
+      "code": "DVL",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 16 900 voy./j",
+      "ixpNets": 89,
+      "lat": 49.3597,
+      "lon": 0.0844,
+      "graphNodeId": 132
+    },
+    {
+      "id": "slo",
+      "name": "Saint-Lô",
+      "code": "SLO",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 20 100 voy./j",
+      "ixpNets": 106,
+      "lat": 49.1156,
+      "lon": -1.0994,
+      "graphNodeId": 133
+    },
+    {
+      "id": "grv",
+      "name": "Granville",
+      "code": "GRV",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 23 400 voy./j",
+      "ixpNets": 123,
+      "lat": 48.8383,
+      "lon": -1.5869,
+      "graphNodeId": 134
+    },
+    {
+      "id": "alc",
+      "name": "Alençon",
+      "code": "ALC",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 26 600 voy./j",
+      "ixpNets": 140,
+      "lat": 48.4339,
+      "lon": 0.0989,
+      "graphNodeId": 135
+    },
+    {
+      "id": "arg",
+      "name": "Argentan",
+      "code": "ARG",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 29 800 voy./j",
+      "ixpNets": 157,
+      "lat": 48.7386,
+      "lon": -0.0253,
+      "graphNodeId": 136
+    },
+    {
+      "id": "lva",
+      "name": "Laval",
+      "code": "LVA",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 48 700 voy./j",
+      "ixpNets": 174,
+      "lat": 48.0764,
+      "lon": -0.7608,
+      "graphNodeId": 137
+    },
+    {
+      "id": "vit",
+      "name": "Vitré",
+      "code": "VIT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 20 700 voy./j",
+      "ixpNets": 74,
+      "lat": 48.1225,
+      "lon": -1.2119,
+      "graphNodeId": 138
+    },
+    {
+      "id": "sbk",
+      "name": "Saint-Brieuc",
+      "code": "SBK",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 25 500 voy./j",
+      "ixpNets": 91,
+      "lat": 48.5078,
+      "lon": -2.765,
+      "graphNodeId": 139
+    },
+    {
+      "id": "ggp",
+      "name": "Guingamp",
+      "code": "GGP",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 30 200 voy./j",
+      "ixpNets": 108,
+      "lat": 48.5556,
+      "lon": -3.1431,
+      "graphNodeId": 140
+    },
+    {
+      "id": "lai",
+      "name": "Lannion",
+      "code": "LAI",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 35 000 voy./j",
+      "ixpNets": 125,
+      "lat": 48.7278,
+      "lon": -3.4594,
+      "graphNodeId": 141
+    },
+    {
+      "id": "mxn",
+      "name": "Morlaix",
+      "code": "MXN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 39 800 voy./j",
+      "ixpNets": 142,
+      "lat": 48.5781,
+      "lon": -3.8325,
+      "graphNodeId": 142
+    },
+    {
+      "id": "rdn",
+      "name": "Redon",
+      "code": "RDN",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 44 500 voy./j",
+      "ixpNets": 159,
+      "lat": 47.6522,
+      "lon": -2.0886,
+      "graphNodeId": 143
+    },
+    {
+      "id": "auy",
+      "name": "Auray",
+      "code": "AUY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 49 300 voy./j",
+      "ixpNets": 176,
+      "lat": 47.6803,
+      "lon": -2.9997,
+      "graphNodeId": 144
+    },
+    {
+      "id": "snr",
+      "name": "Saint-Nazaire",
+      "code": "SNR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 21 300 voy./j",
+      "ixpNets": 76,
+      "lat": 47.2869,
+      "lon": -2.2111,
+      "graphNodeId": 145
+    },
+    {
+      "id": "lry",
+      "name": "La Roche-sur-Yon",
+      "code": "LRY",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 26 000 voy./j",
+      "ixpNets": 93,
+      "lat": 46.6722,
+      "lon": -1.4356,
+      "graphNodeId": 146
+    },
+    {
+      "id": "lso",
+      "name": "Les Sables-d'Olonne",
+      "code": "LSO",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 30 800 voy./j",
+      "ixpNets": 110,
+      "lat": 46.4997,
+      "lon": -1.7789,
+      "graphNodeId": 147
+    },
+    {
+      "id": "cho",
+      "name": "Cholet",
+      "code": "CHO",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ouigo",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · OUIGO · TER · 35 600 voy./j",
+      "ixpNets": 127,
+      "lat": 47.0653,
+      "lon": -0.8703,
+      "graphNodeId": 148
+    },
+    {
+      "id": "smr",
+      "name": "Saumur",
+      "code": "SMR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 40 300 voy./j",
+      "ixpNets": 144,
+      "lat": 47.2686,
+      "lon": -0.0717,
+      "graphNodeId": 149
+    },
+    {
+      "id": "vrz",
+      "name": "Vierzon-Ville",
+      "code": "VRZ",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 45 100 voy./j",
+      "ixpNets": 161,
+      "lat": 47.2264,
+      "lon": 2.0594,
+      "graphNodeId": 150
+    },
+    {
+      "id": "chx",
+      "name": "Châteauroux",
+      "code": "CHX",
+      "country": "FR",
+      "brands": [
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "Intercités · TER · 33 800 voy./j",
+      "ixpNets": 178,
+      "lat": 46.8097,
+      "lon": 1.6997,
+      "graphNodeId": 151
+    },
+    {
+      "id": "aux",
+      "name": "Auxerre Saint-Gervais",
+      "code": "AUX",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 21 800 voy./j",
+      "ixpNets": 78,
+      "lat": 47.7981,
+      "lon": 3.5861,
+      "graphNodeId": 152
+    },
+    {
+      "id": "sns",
+      "name": "Sens",
+      "code": "SNS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "intercites",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · Intercités · TER · 26 600 voy./j",
+      "ixpNets": 95,
+      "lat": 48.1981,
+      "lon": 3.2675,
+      "graphNodeId": 153
+    },
+    {
+      "id": "qyr",
+      "name": "Troyes",
+      "code": "QYR",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 31 400 voy./j",
+      "ixpNets": 112,
+      "lat": 48.2961,
+      "lon": 4.0653,
+      "graphNodeId": 154
+    },
+    {
+      "id": "chm",
+      "name": "Chaumont",
+      "code": "CHM",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 36 100 voy./j",
+      "ixpNets": 129,
+      "lat": 48.1097,
+      "lon": 5.1344,
+      "graphNodeId": 155
+    },
+    {
+      "id": "bfv",
+      "name": "Belfort-Ville",
+      "code": "BFV",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 40 900 voy./j",
+      "ixpNets": 146,
+      "lat": 47.6336,
+      "lon": 6.8539,
+      "graphNodeId": 156
+    },
+    {
+      "id": "mbd",
+      "name": "Montbéliard",
+      "code": "MBD",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 45 600 voy./j",
+      "ixpNets": 163,
+      "lat": 47.5086,
+      "lon": 6.8014,
+      "graphNodeId": 157
+    },
+    {
+      "id": "epl",
+      "name": "Épinal",
+      "code": "EPL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 50 400 voy./j",
+      "ixpNets": 180,
+      "lat": 48.1781,
+      "lon": 6.4414,
+      "graphNodeId": 158
+    },
+    {
+      "id": "sdv",
+      "name": "Saint-Dié-des-Vosges",
+      "code": "SDV",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 22 400 voy./j",
+      "ixpNets": 80,
+      "lat": 48.2819,
+      "lon": 6.9486,
+      "graphNodeId": 159
+    },
+    {
+      "id": "bld",
+      "name": "Bar-le-Duc",
+      "code": "BLD",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 27 200 voy./j",
+      "ixpNets": 97,
+      "lat": 48.7736,
+      "lon": 5.1672,
+      "graphNodeId": 160
+    },
+    {
+      "id": "vrd",
+      "name": "Verdun",
+      "code": "VRD",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 31 900 voy./j",
+      "ixpNets": 114,
+      "lat": 49.1653,
+      "lon": 5.3789,
+      "graphNodeId": 161
+    },
+    {
+      "id": "thv",
+      "name": "Thionville",
+      "code": "THV",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 36 700 voy./j",
+      "ixpNets": 131,
+      "lat": 49.3542,
+      "lon": 6.1686,
+      "graphNodeId": 162
+    },
+    {
+      "id": "fbc",
+      "name": "Forbach",
+      "code": "FBC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 41 400 voy./j",
+      "ixpNets": 148,
+      "lat": 49.1894,
+      "lon": 6.9006,
+      "graphNodeId": 163
+    },
+    {
+      "id": "srb",
+      "name": "Sarrebourg",
+      "code": "SRB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 46 200 voy./j",
+      "ixpNets": 165,
+      "lat": 48.7381,
+      "lon": 7.0528,
+      "graphNodeId": 164
+    },
+    {
+      "id": "hag",
+      "name": "Haguenau",
+      "code": "HAG",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 51 000 voy./j",
+      "ixpNets": 182,
+      "lat": 48.8136,
+      "lon": 7.7825,
+      "graphNodeId": 165
+    },
+    {
+      "id": "sel",
+      "name": "Sélestat",
+      "code": "SEL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 23 000 voy./j",
+      "ixpNets": 82,
+      "lat": 48.2597,
+      "lon": 7.4431,
+      "graphNodeId": 166
+    },
+    {
+      "id": "cmz",
+      "name": "Charleville-Mézières",
+      "code": "CMZ",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 27 700 voy./j",
+      "ixpNets": 99,
+      "lat": 49.7675,
+      "lon": 4.7244,
+      "graphNodeId": 167
+    },
+    {
+      "id": "sed",
+      "name": "Sedan",
+      "code": "SED",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 32 500 voy./j",
+      "ixpNets": 116,
+      "lat": 49.6967,
+      "lon": 4.9317,
+      "graphNodeId": 168
+    },
+    {
+      "id": "lao",
+      "name": "Laon",
+      "code": "LAO",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 37 200 voy./j",
+      "ixpNets": 133,
+      "lat": 49.5706,
+      "lon": 3.6242,
+      "graphNodeId": 169
+    },
+    {
+      "id": "sos",
+      "name": "Soissons",
+      "code": "SOS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 42 000 voy./j",
+      "ixpNets": 150,
+      "lat": 49.3694,
+      "lon": 3.3381,
+      "graphNodeId": 170
+    },
+    {
+      "id": "cmp",
+      "name": "Compiègne",
+      "code": "CMP",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 46 800 voy./j",
+      "ixpNets": 167,
+      "lat": 49.4222,
+      "lon": 2.8239,
+      "graphNodeId": 171
+    },
+    {
+      "id": "crl",
+      "name": "Creil",
+      "code": "CRL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 51 500 voy./j",
+      "ixpNets": 184,
+      "lat": 49.2639,
+      "lon": 2.4692,
+      "graphNodeId": 172
+    },
+    {
+      "id": "bva",
+      "name": "Beauvais",
+      "code": "BVA",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 23 500 voy./j",
+      "ixpNets": 84,
+      "lat": 49.4264,
+      "lon": 2.0894,
+      "graphNodeId": 173
+    },
+    {
+      "id": "sqt",
+      "name": "Saint-Quentin",
+      "code": "SQT",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 28 300 voy./j",
+      "ixpNets": 101,
+      "lat": 49.84,
+      "lon": 3.2972,
+      "graphNodeId": 174
+    },
+    {
+      "id": "cmb",
+      "name": "Cambrai",
+      "code": "CMB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 33 000 voy./j",
+      "ixpNets": 118,
+      "lat": 50.1764,
+      "lon": 3.2411,
+      "graphNodeId": 175
+    },
+    {
+      "id": "vlc",
+      "name": "Valenciennes",
+      "code": "VLC",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 37 800 voy./j",
+      "ixpNets": 135,
+      "lat": 50.3631,
+      "lon": 3.5169,
+      "graphNodeId": 176
+    },
+    {
+      "id": "dou",
+      "name": "Douai",
+      "code": "DOU",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 42 600 voy./j",
+      "ixpNets": 152,
+      "lat": 50.3717,
+      "lon": 3.09,
+      "graphNodeId": 177
+    },
+    {
+      "id": "lns",
+      "name": "Lens",
+      "code": "LNS",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 47 300 voy./j",
+      "ixpNets": 169,
+      "lat": 50.4269,
+      "lon": 2.8281,
+      "graphNodeId": 178
+    },
+    {
+      "id": "bet",
+      "name": "Béthune",
+      "code": "BET",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 19 300 voy./j",
+      "ixpNets": 69,
+      "lat": 50.5214,
+      "lon": 2.6406,
+      "graphNodeId": 179
+    },
+    {
+      "id": "hzb",
+      "name": "Hazebrouck",
+      "code": "HZB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 24 100 voy./j",
+      "ixpNets": 86,
+      "lat": 50.7247,
+      "lon": 2.5414,
+      "graphNodeId": 180
+    },
+    {
+      "id": "bol",
+      "name": "Boulogne-Ville",
+      "code": "BOL",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 28 800 voy./j",
+      "ixpNets": 103,
+      "lat": 50.7156,
+      "lon": 1.6097,
+      "graphNodeId": 181
+    },
+    {
+      "id": "abb",
+      "name": "Abbeville",
+      "code": "ABB",
+      "country": "FR",
+      "brands": [
+        "tgv_inoui",
+        "ter"
+      ],
+      "isHighSpeed": true,
+      "ixp": "TGV INOUI · TER · 33 600 voy./j",
+      "ixpNets": 120,
+      "lat": 50.1022,
+      "lon": 1.8244,
+      "graphNodeId": 182
+    },
+    {
+      "id": "dpe",
+      "name": "Dieppe",
+      "code": "DPE",
+      "country": "FR",
+      "brands": [
+        "ter"
+      ],
+      "isHighSpeed": false,
+      "ixp": "TER · 26 000 voy./j",
+      "ixpNets": 137,
+      "lat": 49.9219,
+      "lon": 1.0778,
+      "graphNodeId": 183
+    }
+  ]
+}

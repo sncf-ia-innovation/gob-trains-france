@@ -1,0 +1,20 @@
+{
+  "name": "gob-trains-france",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Global Rail Backbone — Atlas 3D des Lignes & Trains en France (SNCF Open Data)",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node tests/verify-all.mjs",
+    "verify": "node tests/verify-all.mjs",
+    "build:globe": "node scripts/build-globe-france.mjs",
+    "build:lines": "node scripts/fetch-sncf-opendata-lines.mjs",
+    "build:trains": "node scripts/build-trains-timetable.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

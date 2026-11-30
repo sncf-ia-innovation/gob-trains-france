@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0A0B0D" />
+    <meta name="description" content="Atlas Ferroviaire 3D de la France en Temps Réel — Lignes LGV, Réseau Ferré National, Gares et Circulation des Trains (SNCF Open Data)" />
+    <title>Réseau Ferré National — Atlas 3D Grande Vitesse &amp; Flux SNCF</title>
+    <script>
+      (function () {
+        const origFetch = window.fetch.bind(window);
+        window.fetch = function (input, init) {
+          const base = new URL(".", window.location.href);
+          if (typeof input === "string" && /^\/(data|assets|src)\//.test(input)) {
+            input = new URL("." + input, base).href;
+          } else if (input instanceof Request) {
+            const u = new URL(input.url, window.location.origin);
+            if (u.origin === window.location.origin && /^\/(data|assets|src)\//.test(u.pathname)) {
+              input = new Request(new URL("." + u.pathname + u.search, base).href, input);
+            }
+          }
+          return origFetch(input, init);
+        };
+      })();
+    </script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BnN7Hcyk.css" />
+    <link rel="stylesheet" href="./src/trains-custom.css" />
+    <script src="./src/app-trains-patch.js"></script>
+    <script type="module" crossorigin src="./assets/index-trains.js" data-fallback-bundle="./assets/index-DTLCJOtM.js"></script>
+    <script type="module" src="./src/trains-hud-overlay.js"></script>
+  </head>
+  <body style="background-color: #0A0B0D; color: #EEF1F6; margin: 0;">
+    <div id="root"></div>
+  </body>
+</html>

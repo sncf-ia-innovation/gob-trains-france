@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 26" fill="none">
+  <!-- Symbole courbe regionale TER SNCF -->
+  <path d="M3.5 20.5C6.2 10.8 14.2 4.5 24.5 4.2C20.2 7.8 16.8 13.2 15.2 20.5H3.5Z" fill="#38BDF8"/>
+  <path d="M10.8 20.5C12.8 13.6 18.2 8.6 26.2 7.2L23.8 20.5H10.8Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <!-- Lettrage officiel TER en italique dynamique blanc (#FFFFFF) -->
+  <g fill="#FFFFFF">
+    <!-- T -->
+    <path d="M30.5 4.5H49.2L48.1 9.2H41.3L38.0 22.5H32.6L35.9 9.2H29.4L30.5 4.5Z"/>
+    <!-- E -->
+    <path d="M51.2 4.5H67.4L66.3 9.0H55.5L54.9 11.4H64.5L63.5 15.6H53.9L53.2 18.0H64.2L63.1 22.5H46.8L51.2 4.5Z"/>
+    <!-- R -->
+    <path d="M70.0 4.5H81.2C86.2 4.5 89.0 7.0 88.2 10.8C87.6 13.5 85.4 15.4 82.4 16.1L85.6 22.5H79.6L77.0 16.6H74.4L72.9 22.5H67.5L70.0 4.5ZM79.4 12.6C81.5 12.6 82.8 11.7 83.1 10.4C83.4 9.1 82.4 8.4 80.3 8.4H76.4L75.4 12.6H79.4Z"/>
+  </g>
+</svg>

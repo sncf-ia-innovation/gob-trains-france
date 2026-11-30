@@ -1,0 +1,3938 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "lat": 48.8809,
+      "lon": 2.3553,
+      "kind": "city",
+      "label": "Paris Gare du Nord",
+      "cityId": "pno"
+    },
+    {
+      "id": 1,
+      "lat": 48.8443,
+      "lon": 2.3735,
+      "kind": "city",
+      "label": "Paris Gare de Lyon",
+      "cityId": "ply"
+    },
+    {
+      "id": 2,
+      "lat": 48.8412,
+      "lon": 2.3205,
+      "kind": "city",
+      "label": "Paris Montparnasse",
+      "cityId": "pmp"
+    },
+    {
+      "id": 3,
+      "lat": 48.8768,
+      "lon": 2.3593,
+      "kind": "city",
+      "label": "Paris Gare de l'Est",
+      "cityId": "pes"
+    },
+    {
+      "id": 4,
+      "lat": 48.8762,
+      "lon": 2.3253,
+      "kind": "city",
+      "label": "Paris Saint-Lazare",
+      "cityId": "psl"
+    },
+    {
+      "id": 5,
+      "lat": 48.8422,
+      "lon": 2.3659,
+      "kind": "city",
+      "label": "Paris Austerlitz",
+      "cityId": "paz"
+    },
+    {
+      "id": 6,
+      "lat": 48.8698,
+      "lon": 2.7828,
+      "kind": "city",
+      "label": "Marne-la-Vallée Chessy",
+      "cityId": "mlv"
+    },
+    {
+      "id": 7,
+      "lat": 49.0047,
+      "lon": 2.5708,
+      "kind": "city",
+      "label": "Aéroport CDG 2 TGV",
+      "cityId": "cdg"
+    },
+    {
+      "id": 8,
+      "lat": 48.7258,
+      "lon": 2.2612,
+      "kind": "city",
+      "label": "Massy TGV",
+      "cityId": "msy"
+    },
+    {
+      "id": 9,
+      "lat": 45.7606,
+      "lon": 4.8594,
+      "kind": "city",
+      "label": "Lyon Part-Dieu",
+      "cityId": "lpd"
+    },
+    {
+      "id": 10,
+      "lat": 45.7485,
+      "lon": 4.8257,
+      "kind": "landing",
+      "label": "Lyon Perrache",
+      "cityId": "lpe"
+    },
+    {
+      "id": 11,
+      "lat": 43.3028,
+      "lon": 5.3806,
+      "kind": "city",
+      "label": "Marseille Saint-Charles",
+      "cityId": "msc"
+    },
+    {
+      "id": 12,
+      "lat": 44.8258,
+      "lon": -0.5561,
+      "kind": "city",
+      "label": "Bordeaux Saint-Jean",
+      "cityId": "bdx"
+    },
+    {
+      "id": 13,
+      "lat": 50.6394,
+      "lon": 3.0752,
+      "kind": "city",
+      "label": "Lille Europe",
+      "cityId": "lil"
+    },
+    {
+      "id": 14,
+      "lat": 50.6366,
+      "lon": 3.0699,
+      "kind": "city",
+      "label": "Lille Flandres",
+      "cityId": "llf"
+    },
+    {
+      "id": 15,
+      "lat": 48.585,
+      "lon": 7.7345,
+      "kind": "city",
+      "label": "Strasbourg",
+      "cityId": "sxb"
+    },
+    {
+      "id": 16,
+      "lat": 48.1033,
+      "lon": -1.6724,
+      "kind": "city",
+      "label": "Rennes",
+      "cityId": "rns"
+    },
+    {
+      "id": 17,
+      "lat": 47.2173,
+      "lon": -1.5419,
+      "kind": "city",
+      "label": "Nantes",
+      "cityId": "nte"
+    },
+    {
+      "id": 18,
+      "lat": 43.6112,
+      "lon": 1.4536,
+      "kind": "city",
+      "label": "Toulouse Matabiau",
+      "cityId": "tls"
+    },
+    {
+      "id": 19,
+      "lat": 43.7045,
+      "lon": 7.2619,
+      "kind": "city",
+      "label": "Nice-Ville",
+      "cityId": "nce"
+    },
+    {
+      "id": 20,
+      "lat": 43.6047,
+      "lon": 3.8807,
+      "kind": "city",
+      "label": "Montpellier Saint-Roch",
+      "cityId": "mtp"
+    },
+    {
+      "id": 21,
+      "lat": 47.3234,
+      "lon": 5.0272,
+      "kind": "city",
+      "label": "Dijon-Ville",
+      "cityId": "djn"
+    },
+    {
+      "id": 22,
+      "lat": 44.9914,
+      "lon": 4.9786,
+      "kind": "landing",
+      "label": "Valence TGV",
+      "cityId": "vla"
+    },
+    {
+      "id": 23,
+      "lat": 43.9216,
+      "lon": 4.786,
+      "kind": "landing",
+      "label": "Avignon TGV",
+      "cityId": "avg"
+    },
+    {
+      "id": 24,
+      "lat": 43.4552,
+      "lon": 5.3175,
+      "kind": "landing",
+      "label": "Aix-en-Provence TGV",
+      "cityId": "aix"
+    },
+    {
+      "id": 25,
+      "lat": 43.1283,
+      "lon": 5.9294,
+      "kind": "landing",
+      "label": "Toulon",
+      "cityId": "tlon"
+    },
+    {
+      "id": 26,
+      "lat": 43.5539,
+      "lon": 7.0197,
+      "kind": "landing",
+      "label": "Cannes",
+      "cityId": "can"
+    },
+    {
+      "id": 27,
+      "lat": 43.8323,
+      "lon": 4.3658,
+      "kind": "landing",
+      "label": "Nîmes",
+      "cityId": "nim"
+    },
+    {
+      "id": 28,
+      "lat": 43.3364,
+      "lon": 3.2189,
+      "kind": "landing",
+      "label": "Béziers",
+      "cityId": "bzr"
+    },
+    {
+      "id": 29,
+      "lat": 43.1904,
+      "lon": 3.0058,
+      "kind": "landing",
+      "label": "Narbonne",
+      "cityId": "nar"
+    },
+    {
+      "id": 30,
+      "lat": 42.6961,
+      "lon": 2.8794,
+      "kind": "landing",
+      "label": "Perpignan",
+      "cityId": "pgf"
+    },
+    {
+      "id": 31,
+      "lat": 45.1915,
+      "lon": 5.7145,
+      "kind": "city",
+      "label": "Grenoble",
+      "cityId": "gnb"
+    },
+    {
+      "id": 32,
+      "lat": 45.5711,
+      "lon": 5.9197,
+      "kind": "landing",
+      "label": "Chambéry - Challes-les-Eaux",
+      "cityId": "cmf"
+    },
+    {
+      "id": 33,
+      "lat": 45.9022,
+      "lon": 6.1219,
+      "kind": "landing",
+      "label": "Annecy",
+      "cityId": "any"
+    },
+    {
+      "id": 34,
+      "lat": 45.4436,
+      "lon": 4.4003,
+      "kind": "landing",
+      "label": "Saint-Étienne Châteaucreux",
+      "cityId": "ste"
+    },
+    {
+      "id": 35,
+      "lat": 47.3861,
+      "lon": 0.7236,
+      "kind": "city",
+      "label": "Saint-Pierre-des-Corps",
+      "cityId": "spc"
+    },
+    {
+      "id": 36,
+      "lat": 46.5821,
+      "lon": 0.3335,
+      "kind": "landing",
+      "label": "Poitiers",
+      "cityId": "pis"
+    },
+    {
+      "id": 37,
+      "lat": 45.6534,
+      "lon": 0.1669,
+      "kind": "landing",
+      "label": "Angoulême",
+      "cityId": "ang"
+    },
+    {
+      "id": 38,
+      "lat": 46.1525,
+      "lon": -1.145,
+      "kind": "landing",
+      "label": "La Rochelle-Ville",
+      "cityId": "lrh"
+    },
+    {
+      "id": 39,
+      "lat": 44.6592,
+      "lon": -1.1653,
+      "kind": "landing",
+      "label": "Arcachon",
+      "cityId": "arc"
+    },
+    {
+      "id": 40,
+      "lat": 43.7189,
+      "lon": -1.0497,
+      "kind": "landing",
+      "label": "Dax",
+      "cityId": "dax"
+    },
+    {
+      "id": 41,
+      "lat": 43.4967,
+      "lon": -1.4703,
+      "kind": "landing",
+      "label": "Bayonne",
+      "cityId": "bay"
+    },
+    {
+      "id": 42,
+      "lat": 43.4594,
+      "lon": -1.5458,
+      "kind": "landing",
+      "label": "Biarritz",
+      "cityId": "biq"
+    },
+    {
+      "id": 43,
+      "lat": 43.3531,
+      "lon": -1.7822,
+      "kind": "landing",
+      "label": "Hendaye",
+      "cityId": "hdy"
+    },
+    {
+      "id": 44,
+      "lat": 43.2917,
+      "lon": -0.3694,
+      "kind": "landing",
+      "label": "Pau",
+      "cityId": "pau"
+    },
+    {
+      "id": 45,
+      "lat": 47.9956,
+      "lon": 0.1925,
+      "kind": "city",
+      "label": "Le Mans",
+      "cityId": "lms"
+    },
+    {
+      "id": 46,
+      "lat": 47.4647,
+      "lon": -0.5564,
+      "kind": "landing",
+      "label": "Angers Saint-Laud",
+      "cityId": "ags"
+    },
+    {
+      "id": 47,
+      "lat": 48.3878,
+      "lon": -4.4803,
+      "kind": "landing",
+      "label": "Brest",
+      "cityId": "bes"
+    },
+    {
+      "id": 48,
+      "lat": 47.9944,
+      "lon": -4.0922,
+      "kind": "landing",
+      "label": "Quimper",
+      "cityId": "qpr"
+    },
+    {
+      "id": 49,
+      "lat": 47.6653,
+      "lon": -2.7525,
+      "kind": "landing",
+      "label": "Vannes",
+      "cityId": "vne"
+    },
+    {
+      "id": 50,
+      "lat": 47.7556,
+      "lon": -3.3661,
+      "kind": "landing",
+      "label": "Lorient",
+      "cityId": "lrt"
+    },
+    {
+      "id": 51,
+      "lat": 48.6472,
+      "lon": -2.0039,
+      "kind": "landing",
+      "label": "Saint-Malo",
+      "cityId": "sml"
+    },
+    {
+      "id": 52,
+      "lat": 49.2147,
+      "lon": 3.9945,
+      "kind": "landing",
+      "label": "Champagne-Ardenne TGV",
+      "cityId": "rms"
+    },
+    {
+      "id": 53,
+      "lat": 49.1094,
+      "lon": 6.1772,
+      "kind": "city",
+      "label": "Metz-Ville",
+      "cityId": "mtz"
+    },
+    {
+      "id": 54,
+      "lat": 48.6897,
+      "lon": 6.1744,
+      "kind": "city",
+      "label": "Nancy-Ville",
+      "cityId": "ncy"
+    },
+    {
+      "id": 55,
+      "lat": 48.0725,
+      "lon": 7.3469,
+      "kind": "landing",
+      "label": "Colmar",
+      "cityId": "clm"
+    },
+    {
+      "id": 56,
+      "lat": 47.7425,
+      "lon": 7.3431,
+      "kind": "city",
+      "label": "Mulhouse-Ville",
+      "cityId": "mlh"
+    },
+    {
+      "id": 57,
+      "lat": 47.3072,
+      "lon": 5.9536,
+      "kind": "landing",
+      "label": "Besançon Franche-Comté TGV",
+      "cityId": "bsn"
+    },
+    {
+      "id": 58,
+      "lat": 47.5853,
+      "lon": 6.8964,
+      "kind": "landing",
+      "label": "Belfort-Montbéliard TGV",
+      "cityId": "blf"
+    },
+    {
+      "id": 59,
+      "lat": 50.2869,
+      "lon": 2.7814,
+      "kind": "landing",
+      "label": "Arras",
+      "cityId": "arr"
+    },
+    {
+      "id": 60,
+      "lat": 49.8906,
+      "lon": 2.3081,
+      "kind": "landing",
+      "label": "Amiens",
+      "cityId": "ami"
+    },
+    {
+      "id": 61,
+      "lat": 50.9019,
+      "lon": 1.8119,
+      "kind": "landing",
+      "label": "Calais-Fréthun",
+      "cityId": "cal"
+    },
+    {
+      "id": 62,
+      "lat": 51.0306,
+      "lon": 2.3686,
+      "kind": "landing",
+      "label": "Dunkerque",
+      "cityId": "dkk"
+    },
+    {
+      "id": 63,
+      "lat": 49.4488,
+      "lon": 1.0942,
+      "kind": "city",
+      "label": "Rouen Rive-Droite",
+      "cityId": "rou"
+    },
+    {
+      "id": 64,
+      "lat": 49.4926,
+      "lon": 0.1251,
+      "kind": "landing",
+      "label": "Le Havre",
+      "cityId": "lhv"
+    },
+    {
+      "id": 65,
+      "lat": 49.1764,
+      "lon": -0.3475,
+      "kind": "city",
+      "label": "Caen",
+      "cityId": "cae"
+    },
+    {
+      "id": 66,
+      "lat": 49.6336,
+      "lon": -1.6214,
+      "kind": "landing",
+      "label": "Cherbourg",
+      "cityId": "chb"
+    },
+    {
+      "id": 67,
+      "lat": 47.9267,
+      "lon": 1.9069,
+      "kind": "landing",
+      "label": "Les Aubrais - Orléans",
+      "cityId": "orp"
+    },
+    {
+      "id": 68,
+      "lat": 47.0942,
+      "lon": 2.3944,
+      "kind": "landing",
+      "label": "Bourges",
+      "cityId": "brg"
+    },
+    {
+      "id": 69,
+      "lat": 46.9872,
+      "lon": 3.1506,
+      "kind": "landing",
+      "label": "Nevers",
+      "cityId": "nvs"
+    },
+    {
+      "id": 70,
+      "lat": 45.8362,
+      "lon": 1.2676,
+      "kind": "city",
+      "label": "Limoges Bénédictins",
+      "cityId": "lim"
+    },
+    {
+      "id": 71,
+      "lat": 45.7789,
+      "lon": 3.1006,
+      "kind": "city",
+      "label": "Clermont-Ferrand",
+      "cityId": "cfe"
+    },
+    {
+      "id": 72,
+      "lat": 51.5315,
+      "lon": -0.1261,
+      "kind": "city",
+      "label": "London St Pancras",
+      "cityId": "lon"
+    },
+    {
+      "id": 73,
+      "lat": 50.8357,
+      "lon": 4.3365,
+      "kind": "city",
+      "label": "Bruxelles-Midi",
+      "cityId": "bru"
+    },
+    {
+      "id": 74,
+      "lat": 51.9244,
+      "lon": 4.4689,
+      "kind": "city",
+      "label": "Rotterdam Centraal",
+      "cityId": "rtd"
+    },
+    {
+      "id": 75,
+      "lat": 52.3791,
+      "lon": 4.9003,
+      "kind": "city",
+      "label": "Amsterdam Centraal",
+      "cityId": "ams"
+    },
+    {
+      "id": 76,
+      "lat": 46.2102,
+      "lon": 6.1424,
+      "kind": "city",
+      "label": "Genève Cornavin",
+      "cityId": "gva"
+    },
+    {
+      "id": 77,
+      "lat": 46.5168,
+      "lon": 6.6291,
+      "kind": "city",
+      "label": "Lausanne",
+      "cityId": "lsn"
+    },
+    {
+      "id": 78,
+      "lat": 47.5476,
+      "lon": 7.5896,
+      "kind": "city",
+      "label": "Bâle CFF",
+      "cityId": "bsl"
+    },
+    {
+      "id": 79,
+      "lat": 47.3779,
+      "lon": 8.5403,
+      "kind": "city",
+      "label": "Zürich HB",
+      "cityId": "zrh"
+    },
+    {
+      "id": 80,
+      "lat": 49.6,
+      "lon": 6.1342,
+      "kind": "city",
+      "label": "Luxembourg",
+      "cityId": "lux"
+    },
+    {
+      "id": 81,
+      "lat": 41.9267,
+      "lon": 8.7386,
+      "kind": "landing",
+      "label": "Ajaccio",
+      "cityId": "aja"
+    },
+    {
+      "id": 82,
+      "lat": 42.7003,
+      "lon": 9.4481,
+      "kind": "landing",
+      "label": "Bastia",
+      "cityId": "bia"
+    },
+    {
+      "id": 83,
+      "lat": 43.9222,
+      "lon": 2.1389,
+      "kind": "landing",
+      "label": "Albi-Ville",
+      "cityId": "alb"
+    },
+    {
+      "id": 84,
+      "lat": 44.3628,
+      "lon": 2.5786,
+      "kind": "landing",
+      "label": "Rodez",
+      "cityId": "rdz"
+    },
+    {
+      "id": 85,
+      "lat": 44.9206,
+      "lon": 2.4358,
+      "kind": "landing",
+      "label": "Aurillac",
+      "cityId": "aur"
+    },
+    {
+      "id": 86,
+      "lat": 45.1522,
+      "lon": 1.5289,
+      "kind": "landing",
+      "label": "Brive-la-Gaillarde",
+      "cityId": "bve"
+    },
+    {
+      "id": 87,
+      "lat": 45.1872,
+      "lon": 0.7078,
+      "kind": "landing",
+      "label": "Périgueux",
+      "cityId": "pgx"
+    },
+    {
+      "id": 88,
+      "lat": 44.2081,
+      "lon": 0.6208,
+      "kind": "landing",
+      "label": "Agen",
+      "cityId": "agf"
+    },
+    {
+      "id": 89,
+      "lat": 43.8894,
+      "lon": -0.5067,
+      "kind": "landing",
+      "label": "Mont-de-Marsan",
+      "cityId": "mdm"
+    },
+    {
+      "id": 90,
+      "lat": 43.2403,
+      "lon": 0.0689,
+      "kind": "landing",
+      "label": "Tarbes",
+      "cityId": "tbf"
+    },
+    {
+      "id": 91,
+      "lat": 42.9694,
+      "lon": 1.6078,
+      "kind": "landing",
+      "label": "Foix",
+      "cityId": "fox"
+    },
+    {
+      "id": 92,
+      "lat": 43.2181,
+      "lon": 2.3519,
+      "kind": "landing",
+      "label": "Carcassonne",
+      "cityId": "ccf"
+    },
+    {
+      "id": 93,
+      "lat": 43.4128,
+      "lon": 3.6967,
+      "kind": "landing",
+      "label": "Sète",
+      "cityId": "set"
+    },
+    {
+      "id": 94,
+      "lat": 44.1281,
+      "lon": 4.0858,
+      "kind": "landing",
+      "label": "Alès",
+      "cityId": "als"
+    },
+    {
+      "id": 95,
+      "lat": 44.5219,
+      "lon": 3.5019,
+      "kind": "landing",
+      "label": "Mende",
+      "cityId": "men"
+    },
+    {
+      "id": 96,
+      "lat": 45.0428,
+      "lon": 3.8925,
+      "kind": "landing",
+      "label": "Le Puy-en-Velay",
+      "cityId": "lpy"
+    },
+    {
+      "id": 97,
+      "lat": 46.3397,
+      "lon": 2.5964,
+      "kind": "landing",
+      "label": "Montluçon-Ville",
+      "cityId": "mlu"
+    },
+    {
+      "id": 98,
+      "lat": 46.5614,
+      "lon": 3.3389,
+      "kind": "landing",
+      "label": "Moulins-sur-Allier",
+      "cityId": "mou"
+    },
+    {
+      "id": 99,
+      "lat": 46.1269,
+      "lon": 3.4303,
+      "kind": "landing",
+      "label": "Vichy",
+      "cityId": "vhy"
+    },
+    {
+      "id": 100,
+      "lat": 46.0403,
+      "lon": 4.0631,
+      "kind": "landing",
+      "label": "Roanne",
+      "cityId": "rne"
+    },
+    {
+      "id": 101,
+      "lat": 46.3025,
+      "lon": 4.8256,
+      "kind": "landing",
+      "label": "Mâcon-Ville",
+      "cityId": "mac"
+    },
+    {
+      "id": 102,
+      "lat": 46.7808,
+      "lon": 4.8431,
+      "kind": "landing",
+      "label": "Chalon-sur-Saône",
+      "cityId": "chs"
+    },
+    {
+      "id": 103,
+      "lat": 46.1994,
+      "lon": 5.2147,
+      "kind": "landing",
+      "label": "Bourg-en-Bresse",
+      "cityId": "beb"
+    },
+    {
+      "id": 104,
+      "lat": 46.1103,
+      "lon": 5.8247,
+      "kind": "landing",
+      "label": "Bellegarde",
+      "cityId": "blg"
+    },
+    {
+      "id": 105,
+      "lat": 46.3983,
+      "lon": 6.5781,
+      "kind": "landing",
+      "label": "Évian-les-Bains",
+      "cityId": "evi"
+    },
+    {
+      "id": 106,
+      "lat": 46.3686,
+      "lon": 6.4819,
+      "kind": "landing",
+      "label": "Thonon-les-Bains",
+      "cityId": "thn"
+    },
+    {
+      "id": 107,
+      "lat": 45.9064,
+      "lon": 6.7014,
+      "kind": "landing",
+      "label": "Saint-Gervais-les-Bains-Le Fayet",
+      "cityId": "sgf"
+    },
+    {
+      "id": 108,
+      "lat": 45.6192,
+      "lon": 6.7717,
+      "kind": "landing",
+      "label": "Bourg-Saint-Maurice",
+      "cityId": "bsm"
+    },
+    {
+      "id": 109,
+      "lat": 45.1936,
+      "lon": 6.6589,
+      "kind": "landing",
+      "label": "Modane",
+      "cityId": "mod"
+    },
+    {
+      "id": 110,
+      "lat": 44.5633,
+      "lon": 6.0856,
+      "kind": "landing",
+      "label": "Gap",
+      "cityId": "gap"
+    },
+    {
+      "id": 111,
+      "lat": 44.8894,
+      "lon": 6.6331,
+      "kind": "landing",
+      "label": "Briançon",
+      "cityId": "brc"
+    },
+    {
+      "id": 112,
+      "lat": 44.9281,
+      "lon": 4.8925,
+      "kind": "landing",
+      "label": "Valence-Ville",
+      "cityId": "val"
+    },
+    {
+      "id": 113,
+      "lat": 44.5586,
+      "lon": 4.7444,
+      "kind": "landing",
+      "label": "Montélimar",
+      "cityId": "mtl"
+    },
+    {
+      "id": 114,
+      "lat": 44.1375,
+      "lon": 4.8194,
+      "kind": "landing",
+      "label": "Orange",
+      "cityId": "ora"
+    },
+    {
+      "id": 115,
+      "lat": 43.685,
+      "lon": 4.6322,
+      "kind": "landing",
+      "label": "Arles",
+      "cityId": "arl"
+    },
+    {
+      "id": 116,
+      "lat": 43.6406,
+      "lon": 5.0886,
+      "kind": "landing",
+      "label": "Salon-de-Provence",
+      "cityId": "sal"
+    },
+    {
+      "id": 117,
+      "lat": 43.5228,
+      "lon": 5.4453,
+      "kind": "landing",
+      "label": "Aix-en-Provence Centre",
+      "cityId": "aiv"
+    },
+    {
+      "id": 118,
+      "lat": 43.1089,
+      "lon": 6.1244,
+      "kind": "landing",
+      "label": "Hyères",
+      "cityId": "hye"
+    },
+    {
+      "id": 119,
+      "lat": 43.4239,
+      "lon": 6.7692,
+      "kind": "landing",
+      "label": "Saint-Raphaël-Valescure",
+      "cityId": "srf"
+    },
+    {
+      "id": 120,
+      "lat": 43.5858,
+      "lon": 7.1197,
+      "kind": "landing",
+      "label": "Antibes",
+      "cityId": "ant"
+    },
+    {
+      "id": 121,
+      "lat": 43.7744,
+      "lon": 7.4931,
+      "kind": "landing",
+      "label": "Menton",
+      "cityId": "mnt"
+    },
+    {
+      "id": 122,
+      "lat": 46.3194,
+      "lon": -0.4547,
+      "kind": "landing",
+      "label": "Niort",
+      "cityId": "nit"
+    },
+    {
+      "id": 123,
+      "lat": 45.7486,
+      "lon": -0.6175,
+      "kind": "landing",
+      "label": "Saintes",
+      "cityId": "snt"
+    },
+    {
+      "id": 124,
+      "lat": 45.6269,
+      "lon": -1.0161,
+      "kind": "landing",
+      "label": "Royan",
+      "cityId": "roy"
+    },
+    {
+      "id": 125,
+      "lat": 46.8147,
+      "lon": 0.5489,
+      "kind": "landing",
+      "label": "Châtellerault",
+      "cityId": "cht"
+    },
+    {
+      "id": 126,
+      "lat": 47.5858,
+      "lon": 1.3247,
+      "kind": "landing",
+      "label": "Blois - Chambord",
+      "cityId": "blo"
+    },
+    {
+      "id": 127,
+      "lat": 47.7917,
+      "lon": 0.9964,
+      "kind": "landing",
+      "label": "Vendôme - Villiers-sur-Loir TGV",
+      "cityId": "vdm"
+    },
+    {
+      "id": 128,
+      "lat": 48.4483,
+      "lon": 1.4814,
+      "kind": "landing",
+      "label": "Chartres",
+      "cityId": "chr"
+    },
+    {
+      "id": 129,
+      "lat": 48.7314,
+      "lon": 1.3703,
+      "kind": "landing",
+      "label": "Dreux",
+      "cityId": "drx"
+    },
+    {
+      "id": 130,
+      "lat": 49.0186,
+      "lon": 1.1494,
+      "kind": "landing",
+      "label": "Évreux Normandie",
+      "cityId": "evx"
+    },
+    {
+      "id": 131,
+      "lat": 49.1375,
+      "lon": 0.2314,
+      "kind": "landing",
+      "label": "Lisieux",
+      "cityId": "lsx"
+    },
+    {
+      "id": 132,
+      "lat": 49.3597,
+      "lon": 0.0844,
+      "kind": "landing",
+      "label": "Trouville-Deauville",
+      "cityId": "dvl"
+    },
+    {
+      "id": 133,
+      "lat": 49.1156,
+      "lon": -1.0994,
+      "kind": "landing",
+      "label": "Saint-Lô",
+      "cityId": "slo"
+    },
+    {
+      "id": 134,
+      "lat": 48.8383,
+      "lon": -1.5869,
+      "kind": "landing",
+      "label": "Granville",
+      "cityId": "grv"
+    },
+    {
+      "id": 135,
+      "lat": 48.4339,
+      "lon": 0.0989,
+      "kind": "landing",
+      "label": "Alençon",
+      "cityId": "alc"
+    },
+    {
+      "id": 136,
+      "lat": 48.7386,
+      "lon": -0.0253,
+      "kind": "landing",
+      "label": "Argentan",
+      "cityId": "arg"
+    },
+    {
+      "id": 137,
+      "lat": 48.0764,
+      "lon": -0.7608,
+      "kind": "landing",
+      "label": "Laval",
+      "cityId": "lva"
+    },
+    {
+      "id": 138,
+      "lat": 48.1225,
+      "lon": -1.2119,
+      "kind": "landing",
+      "label": "Vitré",
+      "cityId": "vit"
+    },
+    {
+      "id": 139,
+      "lat": 48.5078,
+      "lon": -2.765,
+      "kind": "landing",
+      "label": "Saint-Brieuc",
+      "cityId": "sbk"
+    },
+    {
+      "id": 140,
+      "lat": 48.5556,
+      "lon": -3.1431,
+      "kind": "landing",
+      "label": "Guingamp",
+      "cityId": "ggp"
+    },
+    {
+      "id": 141,
+      "lat": 48.7278,
+      "lon": -3.4594,
+      "kind": "landing",
+      "label": "Lannion",
+      "cityId": "lai"
+    },
+    {
+      "id": 142,
+      "lat": 48.5781,
+      "lon": -3.8325,
+      "kind": "landing",
+      "label": "Morlaix",
+      "cityId": "mxn"
+    },
+    {
+      "id": 143,
+      "lat": 47.6522,
+      "lon": -2.0886,
+      "kind": "landing",
+      "label": "Redon",
+      "cityId": "rdn"
+    },
+    {
+      "id": 144,
+      "lat": 47.6803,
+      "lon": -2.9997,
+      "kind": "landing",
+      "label": "Auray",
+      "cityId": "auy"
+    },
+    {
+      "id": 145,
+      "lat": 47.2869,
+      "lon": -2.2111,
+      "kind": "landing",
+      "label": "Saint-Nazaire",
+      "cityId": "snr"
+    },
+    {
+      "id": 146,
+      "lat": 46.6722,
+      "lon": -1.4356,
+      "kind": "landing",
+      "label": "La Roche-sur-Yon",
+      "cityId": "lry"
+    },
+    {
+      "id": 147,
+      "lat": 46.4997,
+      "lon": -1.7789,
+      "kind": "landing",
+      "label": "Les Sables-d'Olonne",
+      "cityId": "lso"
+    },
+    {
+      "id": 148,
+      "lat": 47.0653,
+      "lon": -0.8703,
+      "kind": "landing",
+      "label": "Cholet",
+      "cityId": "cho"
+    },
+    {
+      "id": 149,
+      "lat": 47.2686,
+      "lon": -0.0717,
+      "kind": "landing",
+      "label": "Saumur",
+      "cityId": "smr"
+    },
+    {
+      "id": 150,
+      "lat": 47.2264,
+      "lon": 2.0594,
+      "kind": "landing",
+      "label": "Vierzon-Ville",
+      "cityId": "vrz"
+    },
+    {
+      "id": 151,
+      "lat": 46.8097,
+      "lon": 1.6997,
+      "kind": "landing",
+      "label": "Châteauroux",
+      "cityId": "chx"
+    },
+    {
+      "id": 152,
+      "lat": 47.7981,
+      "lon": 3.5861,
+      "kind": "landing",
+      "label": "Auxerre Saint-Gervais",
+      "cityId": "aux"
+    },
+    {
+      "id": 153,
+      "lat": 48.1981,
+      "lon": 3.2675,
+      "kind": "landing",
+      "label": "Sens",
+      "cityId": "sns"
+    },
+    {
+      "id": 154,
+      "lat": 48.2961,
+      "lon": 4.0653,
+      "kind": "landing",
+      "label": "Troyes",
+      "cityId": "qyr"
+    },
+    {
+      "id": 155,
+      "lat": 48.1097,
+      "lon": 5.1344,
+      "kind": "landing",
+      "label": "Chaumont",
+      "cityId": "chm"
+    },
+    {
+      "id": 156,
+      "lat": 47.6336,
+      "lon": 6.8539,
+      "kind": "landing",
+      "label": "Belfort-Ville",
+      "cityId": "bfv"
+    },
+    {
+      "id": 157,
+      "lat": 47.5086,
+      "lon": 6.8014,
+      "kind": "landing",
+      "label": "Montbéliard",
+      "cityId": "mbd"
+    },
+    {
+      "id": 158,
+      "lat": 48.1781,
+      "lon": 6.4414,
+      "kind": "landing",
+      "label": "Épinal",
+      "cityId": "epl"
+    },
+    {
+      "id": 159,
+      "lat": 48.2819,
+      "lon": 6.9486,
+      "kind": "landing",
+      "label": "Saint-Dié-des-Vosges",
+      "cityId": "sdv"
+    },
+    {
+      "id": 160,
+      "lat": 48.7736,
+      "lon": 5.1672,
+      "kind": "landing",
+      "label": "Bar-le-Duc",
+      "cityId": "bld"
+    },
+    {
+      "id": 161,
+      "lat": 49.1653,
+      "lon": 5.3789,
+      "kind": "landing",
+      "label": "Verdun",
+      "cityId": "vrd"
+    },
+    {
+      "id": 162,
+      "lat": 49.3542,
+      "lon": 6.1686,
+      "kind": "landing",
+      "label": "Thionville",
+      "cityId": "thv"
+    },
+    {
+      "id": 163,
+      "lat": 49.1894,
+      "lon": 6.9006,
+      "kind": "landing",
+      "label": "Forbach",
+      "cityId": "fbc"
+    },
+    {
+      "id": 164,
+      "lat": 48.7381,
+      "lon": 7.0528,
+      "kind": "landing",
+      "label": "Sarrebourg",
+      "cityId": "srb"
+    },
+    {
+      "id": 165,
+      "lat": 48.8136,
+      "lon": 7.7825,
+      "kind": "landing",
+      "label": "Haguenau",
+      "cityId": "hag"
+    },
+    {
+      "id": 166,
+      "lat": 48.2597,
+      "lon": 7.4431,
+      "kind": "landing",
+      "label": "Sélestat",
+      "cityId": "sel"
+    },
+    {
+      "id": 167,
+      "lat": 49.7675,
+      "lon": 4.7244,
+      "kind": "landing",
+      "label": "Charleville-Mézières",
+      "cityId": "cmz"
+    },
+    {
+      "id": 168,
+      "lat": 49.6967,
+      "lon": 4.9317,
+      "kind": "landing",
+      "label": "Sedan",
+      "cityId": "sed"
+    },
+    {
+      "id": 169,
+      "lat": 49.5706,
+      "lon": 3.6242,
+      "kind": "landing",
+      "label": "Laon",
+      "cityId": "lao"
+    },
+    {
+      "id": 170,
+      "lat": 49.3694,
+      "lon": 3.3381,
+      "kind": "landing",
+      "label": "Soissons",
+      "cityId": "sos"
+    },
+    {
+      "id": 171,
+      "lat": 49.4222,
+      "lon": 2.8239,
+      "kind": "landing",
+      "label": "Compiègne",
+      "cityId": "cmp"
+    },
+    {
+      "id": 172,
+      "lat": 49.2639,
+      "lon": 2.4692,
+      "kind": "landing",
+      "label": "Creil",
+      "cityId": "crl"
+    },
+    {
+      "id": 173,
+      "lat": 49.4264,
+      "lon": 2.0894,
+      "kind": "landing",
+      "label": "Beauvais",
+      "cityId": "bva"
+    },
+    {
+      "id": 174,
+      "lat": 49.84,
+      "lon": 3.2972,
+      "kind": "landing",
+      "label": "Saint-Quentin",
+      "cityId": "sqt"
+    },
+    {
+      "id": 175,
+      "lat": 50.1764,
+      "lon": 3.2411,
+      "kind": "landing",
+      "label": "Cambrai",
+      "cityId": "cmb"
+    },
+    {
+      "id": 176,
+      "lat": 50.3631,
+      "lon": 3.5169,
+      "kind": "landing",
+      "label": "Valenciennes",
+      "cityId": "vlc"
+    },
+    {
+      "id": 177,
+      "lat": 50.3717,
+      "lon": 3.09,
+      "kind": "landing",
+      "label": "Douai",
+      "cityId": "dou"
+    },
+    {
+      "id": 178,
+      "lat": 50.4269,
+      "lon": 2.8281,
+      "kind": "landing",
+      "label": "Lens",
+      "cityId": "lns"
+    },
+    {
+      "id": 179,
+      "lat": 50.5214,
+      "lon": 2.6406,
+      "kind": "landing",
+      "label": "Béthune",
+      "cityId": "bet"
+    },
+    {
+      "id": 180,
+      "lat": 50.7247,
+      "lon": 2.5414,
+      "kind": "landing",
+      "label": "Hazebrouck",
+      "cityId": "hzb"
+    },
+    {
+      "id": 181,
+      "lat": 50.7156,
+      "lon": 1.6097,
+      "kind": "landing",
+      "label": "Boulogne-Ville",
+      "cityId": "bol"
+    },
+    {
+      "id": 182,
+      "lat": 50.1022,
+      "lon": 1.8244,
+      "kind": "landing",
+      "label": "Abbeville",
+      "cityId": "abb"
+    },
+    {
+      "id": 183,
+      "lat": 49.9219,
+      "lon": 1.0778,
+      "kind": "landing",
+      "label": "Dieppe",
+      "cityId": "dpe"
+    }
+  ],
+  "edges": [
+    {
+      "u": 1,
+      "v": 9,
+      "cableId": "lgv-sud-est",
+      "polyIndex": 0,
+      "distKm": 423.1,
+      "latencyMs": 116,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 9,
+      "v": 22,
+      "cableId": "lgv-rhone-alpes",
+      "polyIndex": 0,
+      "distKm": 89.4,
+      "latencyMs": 34,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 22,
+      "v": 23,
+      "cableId": "lgv-mediterranee-seg-1",
+      "polyIndex": 0,
+      "distKm": 121.9,
+      "latencyMs": 32,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 23,
+      "v": 24,
+      "cableId": "lgv-mediterranee-seg-2",
+      "polyIndex": 0,
+      "distKm": 67.8,
+      "latencyMs": 20,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 24,
+      "v": 11,
+      "cableId": "lgv-mediterranee-seg-3",
+      "polyIndex": 0,
+      "distKm": 17.7,
+      "latencyMs": 12,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 23,
+      "v": 27,
+      "cableId": "lgv-cnm-seg-1",
+      "polyIndex": 0,
+      "distKm": 36.8,
+      "latencyMs": 14,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 27,
+      "v": 20,
+      "cableId": "lgv-cnm-seg-2",
+      "polyIndex": 0,
+      "distKm": 47.1,
+      "latencyMs": 24,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 2,
+      "v": 8,
+      "cableId": "lgv-atlantique-seg-1",
+      "polyIndex": 0,
+      "distKm": 13.7,
+      "latencyMs": 10,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 8,
+      "v": 127,
+      "cableId": "lgv-atlantique-seg-2",
+      "polyIndex": 0,
+      "distKm": 143.1,
+      "latencyMs": 32,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 127,
+      "v": 35,
+      "cableId": "lgv-atlantique-seg-3",
+      "polyIndex": 0,
+      "distKm": 49.6,
+      "latencyMs": 16,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 2,
+      "v": 8,
+      "cableId": "lgv-atlantique-ouest-seg-1",
+      "polyIndex": 0,
+      "distKm": 13.7,
+      "latencyMs": 10,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 8,
+      "v": 45,
+      "cableId": "lgv-atlantique-ouest-seg-2",
+      "polyIndex": 0,
+      "distKm": 179.5,
+      "latencyMs": 44,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 35,
+      "v": 36,
+      "cableId": "lgv-sea-seg-1",
+      "polyIndex": 0,
+      "distKm": 95.4,
+      "latencyMs": 30,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 36,
+      "v": 37,
+      "cableId": "lgv-sea-seg-2",
+      "polyIndex": 0,
+      "distKm": 104.8,
+      "latencyMs": 32,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 37,
+      "v": 12,
+      "cableId": "lgv-sea-seg-3",
+      "polyIndex": 0,
+      "distKm": 113.1,
+      "latencyMs": 35,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 45,
+      "v": 137,
+      "cableId": "lgv-bretagne-seg-1",
+      "polyIndex": 0,
+      "distKm": 74.3,
+      "latencyMs": 22,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 137,
+      "v": 16,
+      "cableId": "lgv-bretagne-seg-2",
+      "polyIndex": 0,
+      "distKm": 70.4,
+      "latencyMs": 20,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 0,
+      "v": 59,
+      "cableId": "lgv-nord-seg-1",
+      "polyIndex": 0,
+      "distKm": 160.7,
+      "latencyMs": 48,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 59,
+      "v": 13,
+      "cableId": "lgv-nord-seg-2",
+      "polyIndex": 0,
+      "distKm": 44.4,
+      "latencyMs": 14,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 13,
+      "v": 61,
+      "cableId": "lgv-nord-seg-3",
+      "polyIndex": 0,
+      "distKm": 96.9,
+      "latencyMs": 28,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 61,
+      "v": 72,
+      "cableId": "eurostar-londres",
+      "polyIndex": 0,
+      "distKm": 160,
+      "latencyMs": 56,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 13,
+      "v": 73,
+      "cableId": "lgv-bruxelles-seg-1",
+      "polyIndex": 0,
+      "distKm": 95,
+      "latencyMs": 34,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 73,
+      "v": 74,
+      "cableId": "lgv-bruxelles-seg-2",
+      "polyIndex": 0,
+      "distKm": 123.6,
+      "latencyMs": 68,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 74,
+      "v": 75,
+      "cableId": "lgv-bruxelles-seg-3",
+      "polyIndex": 0,
+      "distKm": 60.6,
+      "latencyMs": 42,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 7,
+      "v": 6,
+      "cableId": "lgv-interconnexion-seg-1",
+      "polyIndex": 0,
+      "distKm": 21.7,
+      "latencyMs": 10,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 6,
+      "v": 9,
+      "cableId": "lgv-interconnexion-seg-2",
+      "polyIndex": 0,
+      "distKm": 392.5,
+      "latencyMs": 112,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 7,
+      "v": 59,
+      "cableId": "lgv-interco-nord-seg-1",
+      "polyIndex": 0,
+      "distKm": 144.5,
+      "latencyMs": 40,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 59,
+      "v": 13,
+      "cableId": "lgv-interco-nord-seg-2",
+      "polyIndex": 0,
+      "distKm": 44.4,
+      "latencyMs": 14,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 8,
+      "v": 6,
+      "cableId": "lgv-interco-sud",
+      "polyIndex": 0,
+      "distKm": 44.2,
+      "latencyMs": 32,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 3,
+      "v": 52,
+      "cableId": "lgv-est-seg-1",
+      "polyIndex": 0,
+      "distKm": 144.5,
+      "latencyMs": 42,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 52,
+      "v": 15,
+      "cableId": "lgv-est-seg-2",
+      "polyIndex": 0,
+      "distKm": 299.7,
+      "latencyMs": 66,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 21,
+      "v": 57,
+      "cableId": "lgv-rhin-rhone-seg-1",
+      "polyIndex": 0,
+      "distKm": 74,
+      "latencyMs": 28,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 57,
+      "v": 58,
+      "cableId": "lgv-rhin-rhone-seg-2",
+      "polyIndex": 0,
+      "distKm": 80.4,
+      "latencyMs": 22,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 58,
+      "v": 56,
+      "cableId": "lgv-rhin-rhone-seg-3",
+      "polyIndex": 0,
+      "distKm": 37.9,
+      "latencyMs": 22,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 56,
+      "v": 78,
+      "cableId": "lgv-rhin-rhone-seg-4",
+      "polyIndex": 0,
+      "distKm": 28.6,
+      "latencyMs": 22,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 78,
+      "v": 79,
+      "cableId": "lgv-rhin-rhone-seg-5",
+      "polyIndex": 0,
+      "distKm": 75.6,
+      "latencyMs": 54,
+      "kind": "subsea",
+      "isPrimaryCable": true
+    },
+    {
+      "u": 1,
+      "v": 153,
+      "cableId": "plm-classique-seg-1",
+      "polyIndex": 0,
+      "distKm": 102.2,
+      "latencyMs": 49,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 153,
+      "v": 152,
+      "cableId": "plm-classique-seg-2",
+      "polyIndex": 0,
+      "distKm": 50.8,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 152,
+      "v": 21,
+      "cableId": "plm-classique-seg-3",
+      "polyIndex": 0,
+      "distKm": 130.6,
+      "latencyMs": 62,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 21,
+      "v": 102,
+      "cableId": "plm-classique-seg-4",
+      "polyIndex": 0,
+      "distKm": 63.4,
+      "latencyMs": 30,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 102,
+      "v": 101,
+      "cableId": "plm-classique-seg-5",
+      "polyIndex": 0,
+      "distKm": 54.6,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 101,
+      "v": 9,
+      "cableId": "plm-classique-seg-6",
+      "polyIndex": 0,
+      "distKm": 63.9,
+      "latencyMs": 30,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 9,
+      "v": 10,
+      "cableId": "plm-classique-seg-7",
+      "polyIndex": 0,
+      "distKm": 4,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 10,
+      "v": 22,
+      "cableId": "plm-classique-seg-8",
+      "polyIndex": 0,
+      "distKm": 88.6,
+      "latencyMs": 42,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 22,
+      "v": 112,
+      "cableId": "plm-classique-seg-9",
+      "polyIndex": 0,
+      "distKm": 9.8,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 112,
+      "v": 113,
+      "cableId": "plm-classique-seg-10",
+      "polyIndex": 0,
+      "distKm": 43.1,
+      "latencyMs": 21,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 113,
+      "v": 114,
+      "cableId": "plm-classique-seg-11",
+      "polyIndex": 0,
+      "distKm": 49.6,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 114,
+      "v": 23,
+      "cableId": "plm-classique-seg-12",
+      "polyIndex": 0,
+      "distKm": 24.5,
+      "latencyMs": 12,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 23,
+      "v": 115,
+      "cableId": "plm-classique-seg-13",
+      "polyIndex": 0,
+      "distKm": 29.2,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 115,
+      "v": 116,
+      "cableId": "plm-classique-seg-14",
+      "polyIndex": 0,
+      "distKm": 37.7,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 116,
+      "v": 11,
+      "cableId": "plm-classique-seg-15",
+      "polyIndex": 0,
+      "distKm": 52.7,
+      "latencyMs": 25,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 11,
+      "v": 25,
+      "cableId": "cote-d-azur-seg-1",
+      "polyIndex": 0,
+      "distKm": 51.4,
+      "latencyMs": 44,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 25,
+      "v": 118,
+      "cableId": "cote-d-azur-seg-2",
+      "polyIndex": 0,
+      "distKm": 16.2,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 118,
+      "v": 119,
+      "cableId": "cote-d-azur-seg-3",
+      "polyIndex": 0,
+      "distKm": 71.5,
+      "latencyMs": 48,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 119,
+      "v": 26,
+      "cableId": "cote-d-azur-seg-4",
+      "polyIndex": 0,
+      "distKm": 26.5,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 26,
+      "v": 120,
+      "cableId": "cote-d-azur-seg-5",
+      "polyIndex": 0,
+      "distKm": 9,
+      "latencyMs": 10,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 120,
+      "v": 19,
+      "cableId": "cote-d-azur-seg-6",
+      "polyIndex": 0,
+      "distKm": 18.2,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 19,
+      "v": 121,
+      "cableId": "cote-d-azur-seg-7",
+      "polyIndex": 0,
+      "distKm": 21,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 20,
+      "v": 93,
+      "cableId": "arc-languedoc-seg-1",
+      "polyIndex": 0,
+      "distKm": 26.1,
+      "latencyMs": 12,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 93,
+      "v": 28,
+      "cableId": "arc-languedoc-seg-2",
+      "polyIndex": 0,
+      "distKm": 40.8,
+      "latencyMs": 19,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 28,
+      "v": 29,
+      "cableId": "arc-languedoc-seg-3",
+      "polyIndex": 0,
+      "distKm": 23.8,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 29,
+      "v": 30,
+      "cableId": "arc-languedoc-seg-4",
+      "polyIndex": 0,
+      "distKm": 56,
+      "latencyMs": 36,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 12,
+      "v": 88,
+      "cableId": "transversale-sud-seg-1",
+      "polyIndex": 0,
+      "distKm": 118.9,
+      "latencyMs": 57,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 88,
+      "v": 18,
+      "cableId": "transversale-sud-seg-2",
+      "polyIndex": 0,
+      "distKm": 101.6,
+      "latencyMs": 48,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 18,
+      "v": 92,
+      "cableId": "transversale-sud-seg-3",
+      "polyIndex": 0,
+      "distKm": 89.5,
+      "latencyMs": 43,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 92,
+      "v": 29,
+      "cableId": "transversale-sud-seg-4",
+      "polyIndex": 0,
+      "distKm": 53.9,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 29,
+      "v": 20,
+      "cableId": "transversale-sud-seg-5",
+      "polyIndex": 0,
+      "distKm": 87.2,
+      "latencyMs": 42,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 20,
+      "v": 27,
+      "cableId": "transversale-sud-seg-6",
+      "polyIndex": 0,
+      "distKm": 47.1,
+      "latencyMs": 22,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 27,
+      "v": 115,
+      "cableId": "transversale-sud-seg-7",
+      "polyIndex": 0,
+      "distKm": 27.7,
+      "latencyMs": 13,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 115,
+      "v": 11,
+      "cableId": "transversale-sud-seg-8",
+      "polyIndex": 0,
+      "distKm": 76.2,
+      "latencyMs": 36,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 5,
+      "v": 67,
+      "cableId": "polt-seg-1",
+      "polyIndex": 0,
+      "distKm": 108.6,
+      "latencyMs": 62,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 67,
+      "v": 150,
+      "cableId": "polt-seg-2",
+      "polyIndex": 0,
+      "distKm": 79.4,
+      "latencyMs": 38,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 150,
+      "v": 151,
+      "cableId": "polt-seg-3",
+      "polyIndex": 0,
+      "distKm": 54.3,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 151,
+      "v": 70,
+      "cableId": "polt-seg-4",
+      "polyIndex": 0,
+      "distKm": 114.5,
+      "latencyMs": 55,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 70,
+      "v": 86,
+      "cableId": "polt-seg-5",
+      "polyIndex": 0,
+      "distKm": 79.7,
+      "latencyMs": 38,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 86,
+      "v": 18,
+      "cableId": "polt-seg-6",
+      "polyIndex": 0,
+      "distKm": 174.2,
+      "latencyMs": 83,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 1,
+      "v": 69,
+      "cableId": "paris-clermont-seg-1",
+      "polyIndex": 0,
+      "distKm": 217.9,
+      "latencyMs": 118,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 69,
+      "v": 98,
+      "cableId": "paris-clermont-seg-2",
+      "polyIndex": 0,
+      "distKm": 50.2,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 98,
+      "v": 99,
+      "cableId": "paris-clermont-seg-3",
+      "polyIndex": 0,
+      "distKm": 49.2,
+      "latencyMs": 23,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 99,
+      "v": 71,
+      "cableId": "paris-clermont-seg-4",
+      "polyIndex": 0,
+      "distKm": 46.8,
+      "latencyMs": 22,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 71,
+      "v": 99,
+      "cableId": "clermont-lyon-seg-1",
+      "polyIndex": 0,
+      "distKm": 46.7,
+      "latencyMs": 22,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 99,
+      "v": 100,
+      "cableId": "clermont-lyon-seg-2",
+      "polyIndex": 0,
+      "distKm": 50.2,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 100,
+      "v": 9,
+      "cableId": "clermont-lyon-seg-3",
+      "polyIndex": 0,
+      "distKm": 71.3,
+      "latencyMs": 34,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 17,
+      "v": 46,
+      "cableId": "nantes-lyon-seg-1",
+      "polyIndex": 0,
+      "distKm": 81.9,
+      "latencyMs": 39,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 46,
+      "v": 149,
+      "cableId": "nantes-lyon-seg-2",
+      "polyIndex": 0,
+      "distKm": 42.6,
+      "latencyMs": 20,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 149,
+      "v": 35,
+      "cableId": "nantes-lyon-seg-3",
+      "polyIndex": 0,
+      "distKm": 64.1,
+      "latencyMs": 31,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 35,
+      "v": 150,
+      "cableId": "nantes-lyon-seg-4",
+      "polyIndex": 0,
+      "distKm": 107.2,
+      "latencyMs": 51,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 150,
+      "v": 68,
+      "cableId": "nantes-lyon-seg-5",
+      "polyIndex": 0,
+      "distKm": 29.4,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 68,
+      "v": 69,
+      "cableId": "nantes-lyon-seg-6",
+      "polyIndex": 0,
+      "distKm": 59.8,
+      "latencyMs": 28,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 69,
+      "v": 98,
+      "cableId": "nantes-lyon-seg-7",
+      "polyIndex": 0,
+      "distKm": 50.2,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 98,
+      "v": 100,
+      "cableId": "nantes-lyon-seg-8",
+      "polyIndex": 0,
+      "distKm": 82.6,
+      "latencyMs": 39,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 100,
+      "v": 9,
+      "cableId": "nantes-lyon-seg-9",
+      "polyIndex": 0,
+      "distKm": 71.3,
+      "latencyMs": 34,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 5,
+      "v": 67,
+      "cableId": "paris-bordeaux-classique-seg-1",
+      "polyIndex": 0,
+      "distKm": 108.6,
+      "latencyMs": 62,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 67,
+      "v": 126,
+      "cableId": "paris-bordeaux-classique-seg-2",
+      "polyIndex": 0,
+      "distKm": 59.2,
+      "latencyMs": 28,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 126,
+      "v": 35,
+      "cableId": "paris-bordeaux-classique-seg-3",
+      "polyIndex": 0,
+      "distKm": 52.4,
+      "latencyMs": 25,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 35,
+      "v": 125,
+      "cableId": "paris-bordeaux-classique-seg-4",
+      "polyIndex": 0,
+      "distKm": 65.5,
+      "latencyMs": 31,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 125,
+      "v": 36,
+      "cableId": "paris-bordeaux-classique-seg-5",
+      "polyIndex": 0,
+      "distKm": 30.8,
+      "latencyMs": 15,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 36,
+      "v": 37,
+      "cableId": "paris-bordeaux-classique-seg-6",
+      "polyIndex": 0,
+      "distKm": 104.8,
+      "latencyMs": 32,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 37,
+      "v": 12,
+      "cableId": "paris-bordeaux-classique-seg-7",
+      "polyIndex": 0,
+      "distKm": 113.2,
+      "latencyMs": 35,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 12,
+      "v": 89,
+      "cableId": "landes-pays-basque-seg-1",
+      "polyIndex": 0,
+      "distKm": 113.3,
+      "latencyMs": 54,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 89,
+      "v": 40,
+      "cableId": "landes-pays-basque-seg-2",
+      "polyIndex": 0,
+      "distKm": 48.1,
+      "latencyMs": 23,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 40,
+      "v": 41,
+      "cableId": "landes-pays-basque-seg-3",
+      "polyIndex": 0,
+      "distKm": 42,
+      "latencyMs": 28,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 41,
+      "v": 42,
+      "cableId": "landes-pays-basque-seg-4",
+      "polyIndex": 0,
+      "distKm": 7.4,
+      "latencyMs": 10,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 42,
+      "v": 43,
+      "cableId": "landes-pays-basque-seg-5",
+      "polyIndex": 0,
+      "distKm": 22.8,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 12,
+      "v": 39,
+      "cableId": "bordeaux-arcachon",
+      "polyIndex": 0,
+      "distKm": 55.2,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 41,
+      "v": 40,
+      "cableId": "transpyreneenne-seg-1",
+      "polyIndex": 0,
+      "distKm": 42,
+      "latencyMs": 28,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 40,
+      "v": 44,
+      "cableId": "transpyreneenne-seg-2",
+      "polyIndex": 0,
+      "distKm": 73.7,
+      "latencyMs": 35,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 44,
+      "v": 90,
+      "cableId": "transpyreneenne-seg-3",
+      "polyIndex": 0,
+      "distKm": 49.2,
+      "latencyMs": 23,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 90,
+      "v": 18,
+      "cableId": "transpyreneenne-seg-4",
+      "polyIndex": 0,
+      "distKm": 142,
+      "latencyMs": 68,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 18,
+      "v": 91,
+      "cableId": "transpyreneenne-seg-5",
+      "polyIndex": 0,
+      "distKm": 72.9,
+      "latencyMs": 35,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 17,
+      "v": 146,
+      "cableId": "facade-atlantique-seg-1",
+      "polyIndex": 0,
+      "distKm": 62,
+      "latencyMs": 30,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 146,
+      "v": 147,
+      "cableId": "facade-atlantique-seg-2",
+      "polyIndex": 0,
+      "distKm": 32.6,
+      "latencyMs": 16,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 147,
+      "v": 38,
+      "cableId": "facade-atlantique-seg-3",
+      "polyIndex": 0,
+      "distKm": 68.1,
+      "latencyMs": 32,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 38,
+      "v": 123,
+      "cableId": "facade-atlantique-seg-4",
+      "polyIndex": 0,
+      "distKm": 62.1,
+      "latencyMs": 30,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 123,
+      "v": 124,
+      "cableId": "facade-atlantique-seg-5",
+      "polyIndex": 0,
+      "distKm": 33.9,
+      "latencyMs": 16,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 124,
+      "v": 12,
+      "cableId": "facade-atlantique-seg-6",
+      "polyIndex": 0,
+      "distKm": 105.4,
+      "latencyMs": 50,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 36,
+      "v": 122,
+      "cableId": "poitiers-la-rochelle-seg-1",
+      "polyIndex": 0,
+      "distKm": 70.7,
+      "latencyMs": 34,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 122,
+      "v": 38,
+      "cableId": "poitiers-la-rochelle-seg-2",
+      "polyIndex": 0,
+      "distKm": 57.7,
+      "latencyMs": 27,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 45,
+      "v": 46,
+      "cableId": "loire-ocean-seg-1",
+      "polyIndex": 0,
+      "distKm": 82.6,
+      "latencyMs": 38,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 46,
+      "v": 148,
+      "cableId": "loire-ocean-seg-2",
+      "polyIndex": 0,
+      "distKm": 50.5,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 148,
+      "v": 17,
+      "cableId": "loire-ocean-seg-3",
+      "polyIndex": 0,
+      "distKm": 54.5,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 17,
+      "v": 145,
+      "cableId": "loire-ocean-seg-4",
+      "polyIndex": 0,
+      "distKm": 51.9,
+      "latencyMs": 25,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 16,
+      "v": 139,
+      "cableId": "bretagne-nord-seg-1",
+      "polyIndex": 0,
+      "distKm": 96.6,
+      "latencyMs": 46,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 139,
+      "v": 140,
+      "cableId": "bretagne-nord-seg-2",
+      "polyIndex": 0,
+      "distKm": 28.5,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 140,
+      "v": 141,
+      "cableId": "bretagne-nord-seg-3",
+      "polyIndex": 0,
+      "distKm": 30.2,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 141,
+      "v": 142,
+      "cableId": "bretagne-nord-seg-4",
+      "polyIndex": 0,
+      "distKm": 32.4,
+      "latencyMs": 15,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 142,
+      "v": 47,
+      "cableId": "bretagne-nord-seg-5",
+      "polyIndex": 0,
+      "distKm": 53.7,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 16,
+      "v": 143,
+      "cableId": "bretagne-sud-seg-1",
+      "polyIndex": 0,
+      "distKm": 59.6,
+      "latencyMs": 28,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 143,
+      "v": 49,
+      "cableId": "bretagne-sud-seg-2",
+      "polyIndex": 0,
+      "distKm": 50.6,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 49,
+      "v": 144,
+      "cableId": "bretagne-sud-seg-3",
+      "polyIndex": 0,
+      "distKm": 18.7,
+      "latencyMs": 9,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 144,
+      "v": 50,
+      "cableId": "bretagne-sud-seg-4",
+      "polyIndex": 0,
+      "distKm": 28.8,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 50,
+      "v": 48,
+      "cableId": "bretagne-sud-seg-5",
+      "polyIndex": 0,
+      "distKm": 61.9,
+      "latencyMs": 36,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 17,
+      "v": 143,
+      "cableId": "nantes-quimper-seg-1",
+      "polyIndex": 0,
+      "distKm": 64.6,
+      "latencyMs": 31,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 143,
+      "v": 49,
+      "cableId": "nantes-quimper-seg-2",
+      "polyIndex": 0,
+      "distKm": 50.6,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 49,
+      "v": 50,
+      "cableId": "nantes-quimper-seg-3",
+      "polyIndex": 0,
+      "distKm": 48.3,
+      "latencyMs": 28,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 50,
+      "v": 48,
+      "cableId": "nantes-quimper-seg-4",
+      "polyIndex": 0,
+      "distKm": 61.9,
+      "latencyMs": 36,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 45,
+      "v": 137,
+      "cableId": "rennes-nantes-seg-1",
+      "polyIndex": 0,
+      "distKm": 74.3,
+      "latencyMs": 22,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 137,
+      "v": 138,
+      "cableId": "rennes-nantes-seg-2",
+      "polyIndex": 0,
+      "distKm": 34,
+      "latencyMs": 16,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 138,
+      "v": 16,
+      "cableId": "rennes-nantes-seg-3",
+      "polyIndex": 0,
+      "distKm": 34.4,
+      "latencyMs": 16,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 16,
+      "v": 17,
+      "cableId": "rennes-nantes-seg-4",
+      "polyIndex": 0,
+      "distKm": 103,
+      "latencyMs": 75,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 16,
+      "v": 51,
+      "cableId": "rennes-saint-malo",
+      "polyIndex": 0,
+      "distKm": 68.4,
+      "latencyMs": 33,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 4,
+      "v": 130,
+      "cableId": "ter-normandie-seg-1",
+      "polyIndex": 0,
+      "distKm": 91.3,
+      "latencyMs": 43,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 130,
+      "v": 63,
+      "cableId": "ter-normandie-seg-2",
+      "polyIndex": 0,
+      "distKm": 78.9,
+      "latencyMs": 38,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 63,
+      "v": 183,
+      "cableId": "ter-normandie-seg-3",
+      "polyIndex": 0,
+      "distKm": 52.8,
+      "latencyMs": 25,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 183,
+      "v": 64,
+      "cableId": "ter-normandie-seg-4",
+      "polyIndex": 0,
+      "distKm": 85.8,
+      "latencyMs": 41,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 4,
+      "v": 131,
+      "cableId": "normandie-cotentin-seg-1",
+      "polyIndex": 0,
+      "distKm": 162.5,
+      "latencyMs": 77,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 131,
+      "v": 132,
+      "cableId": "normandie-cotentin-seg-2",
+      "polyIndex": 0,
+      "distKm": 27.1,
+      "latencyMs": 13,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 132,
+      "v": 65,
+      "cableId": "normandie-cotentin-seg-3",
+      "polyIndex": 0,
+      "distKm": 38,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 65,
+      "v": 133,
+      "cableId": "normandie-cotentin-seg-4",
+      "polyIndex": 0,
+      "distKm": 60.3,
+      "latencyMs": 29,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 133,
+      "v": 66,
+      "cableId": "normandie-cotentin-seg-5",
+      "polyIndex": 0,
+      "distKm": 69.6,
+      "latencyMs": 33,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 2,
+      "v": 128,
+      "cableId": "normandie-sud-seg-1",
+      "polyIndex": 0,
+      "distKm": 77.1,
+      "latencyMs": 37,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 128,
+      "v": 45,
+      "cableId": "normandie-sud-seg-2",
+      "polyIndex": 0,
+      "distKm": 111.5,
+      "latencyMs": 53,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 45,
+      "v": 135,
+      "cableId": "normandie-sud-seg-3",
+      "polyIndex": 0,
+      "distKm": 49.6,
+      "latencyMs": 24,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 135,
+      "v": 136,
+      "cableId": "normandie-sud-seg-4",
+      "polyIndex": 0,
+      "distKm": 35.2,
+      "latencyMs": 17,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 136,
+      "v": 129,
+      "cableId": "normandie-sud-seg-5",
+      "polyIndex": 0,
+      "distKm": 105.9,
+      "latencyMs": 50,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 129,
+      "v": 134,
+      "cableId": "normandie-sud-seg-6",
+      "polyIndex": 0,
+      "distKm": 225.6,
+      "latencyMs": 107,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 134,
+      "v": 65,
+      "cableId": "normandie-sud-seg-7",
+      "polyIndex": 0,
+      "distKm": 100.4,
+      "latencyMs": 48,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 0,
+      "v": 172,
+      "cableId": "picardie-nord-seg-1",
+      "polyIndex": 0,
+      "distKm": 43.5,
+      "latencyMs": 21,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 172,
+      "v": 173,
+      "cableId": "picardie-nord-seg-2",
+      "polyIndex": 0,
+      "distKm": 33,
+      "latencyMs": 16,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 173,
+      "v": 60,
+      "cableId": "picardie-nord-seg-3",
+      "polyIndex": 0,
+      "distKm": 54.4,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 60,
+      "v": 182,
+      "cableId": "picardie-nord-seg-4",
+      "polyIndex": 0,
+      "distKm": 41.9,
+      "latencyMs": 20,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 182,
+      "v": 181,
+      "cableId": "picardie-nord-seg-5",
+      "polyIndex": 0,
+      "distKm": 70.6,
+      "latencyMs": 34,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 181,
+      "v": 61,
+      "cableId": "picardie-nord-seg-6",
+      "polyIndex": 0,
+      "distKm": 25.9,
+      "latencyMs": 12,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 0,
+      "v": 172,
+      "cableId": "picardie-est-nord-seg-1",
+      "polyIndex": 0,
+      "distKm": 43.5,
+      "latencyMs": 21,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 172,
+      "v": 171,
+      "cableId": "picardie-est-nord-seg-2",
+      "polyIndex": 0,
+      "distKm": 31.2,
+      "latencyMs": 15,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 171,
+      "v": 170,
+      "cableId": "picardie-est-nord-seg-3",
+      "polyIndex": 0,
+      "distKm": 37.8,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 170,
+      "v": 169,
+      "cableId": "picardie-est-nord-seg-4",
+      "polyIndex": 0,
+      "distKm": 30.6,
+      "latencyMs": 15,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 169,
+      "v": 174,
+      "cableId": "picardie-est-nord-seg-5",
+      "polyIndex": 0,
+      "distKm": 38.2,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 174,
+      "v": 175,
+      "cableId": "picardie-est-nord-seg-6",
+      "polyIndex": 0,
+      "distKm": 37.7,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 175,
+      "v": 176,
+      "cableId": "picardie-est-nord-seg-7",
+      "polyIndex": 0,
+      "distKm": 28.6,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 176,
+      "v": 177,
+      "cableId": "picardie-est-nord-seg-8",
+      "polyIndex": 0,
+      "distKm": 30.4,
+      "latencyMs": 14,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 177,
+      "v": 59,
+      "cableId": "picardie-est-nord-seg-9",
+      "polyIndex": 0,
+      "distKm": 24,
+      "latencyMs": 11,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 59,
+      "v": 178,
+      "cableId": "picardie-est-nord-seg-10",
+      "polyIndex": 0,
+      "distKm": 16,
+      "latencyMs": 8,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 178,
+      "v": 179,
+      "cableId": "picardie-est-nord-seg-11",
+      "polyIndex": 0,
+      "distKm": 17.1,
+      "latencyMs": 8,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 179,
+      "v": 180,
+      "cableId": "picardie-est-nord-seg-12",
+      "polyIndex": 0,
+      "distKm": 23.7,
+      "latencyMs": 11,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 180,
+      "v": 14,
+      "cableId": "picardie-est-nord-seg-13",
+      "polyIndex": 0,
+      "distKm": 38.6,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 14,
+      "v": 180,
+      "cableId": "flandre-littoral-seg-1",
+      "polyIndex": 0,
+      "distKm": 38.6,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 180,
+      "v": 62,
+      "cableId": "flandre-littoral-seg-2",
+      "polyIndex": 0,
+      "distKm": 36.2,
+      "latencyMs": 17,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 62,
+      "v": 61,
+      "cableId": "flandre-littoral-seg-3",
+      "polyIndex": 0,
+      "distKm": 41.6,
+      "latencyMs": 20,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 168,
+      "v": 167,
+      "cableId": "sillon-lorrain-seg-1",
+      "polyIndex": 0,
+      "distKm": 17,
+      "latencyMs": 8,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 167,
+      "v": 52,
+      "cableId": "sillon-lorrain-seg-2",
+      "polyIndex": 0,
+      "distKm": 83,
+      "latencyMs": 40,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 52,
+      "v": 160,
+      "cableId": "sillon-lorrain-seg-3",
+      "polyIndex": 0,
+      "distKm": 104.1,
+      "latencyMs": 50,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 160,
+      "v": 161,
+      "cableId": "sillon-lorrain-seg-4",
+      "polyIndex": 0,
+      "distKm": 46.3,
+      "latencyMs": 22,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 161,
+      "v": 54,
+      "cableId": "sillon-lorrain-seg-5",
+      "polyIndex": 0,
+      "distKm": 80.7,
+      "latencyMs": 38,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 54,
+      "v": 158,
+      "cableId": "sillon-lorrain-seg-6",
+      "polyIndex": 0,
+      "distKm": 61.1,
+      "latencyMs": 29,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 158,
+      "v": 159,
+      "cableId": "sillon-lorrain-seg-7",
+      "polyIndex": 0,
+      "distKm": 39.4,
+      "latencyMs": 19,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 159,
+      "v": 53,
+      "cableId": "sillon-lorrain-seg-8",
+      "polyIndex": 0,
+      "distKm": 109.6,
+      "latencyMs": 52,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 53,
+      "v": 162,
+      "cableId": "sillon-lorrain-seg-9",
+      "polyIndex": 0,
+      "distKm": 27.3,
+      "latencyMs": 13,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 162,
+      "v": 80,
+      "cableId": "sillon-lorrain-seg-10",
+      "polyIndex": 0,
+      "distKm": 27.5,
+      "latencyMs": 13,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 53,
+      "v": 163,
+      "cableId": "lorraine-alsace-seg-1",
+      "polyIndex": 0,
+      "distKm": 54.7,
+      "latencyMs": 26,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 163,
+      "v": 164,
+      "cableId": "lorraine-alsace-seg-2",
+      "polyIndex": 0,
+      "distKm": 51.7,
+      "latencyMs": 25,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 164,
+      "v": 15,
+      "cableId": "lorraine-alsace-seg-3",
+      "polyIndex": 0,
+      "distKm": 56,
+      "latencyMs": 27,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 15,
+      "v": 165,
+      "cableId": "lorraine-alsace-seg-4",
+      "polyIndex": 0,
+      "distKm": 25.7,
+      "latencyMs": 12,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 3,
+      "v": 154,
+      "cableId": "ter-grand-est-seg-1",
+      "polyIndex": 0,
+      "distKm": 145.9,
+      "latencyMs": 69,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 154,
+      "v": 155,
+      "cableId": "ter-grand-est-seg-2",
+      "polyIndex": 0,
+      "distKm": 84.4,
+      "latencyMs": 40,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 155,
+      "v": 156,
+      "cableId": "ter-grand-est-seg-3",
+      "polyIndex": 0,
+      "distKm": 143.2,
+      "latencyMs": 68,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 156,
+      "v": 157,
+      "cableId": "ter-grand-est-seg-4",
+      "polyIndex": 0,
+      "distKm": 14.5,
+      "latencyMs": 7,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 157,
+      "v": 58,
+      "cableId": "ter-grand-est-seg-5",
+      "polyIndex": 0,
+      "distKm": 11.2,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 58,
+      "v": 56,
+      "cableId": "ter-grand-est-seg-6",
+      "polyIndex": 0,
+      "distKm": 37.9,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 56,
+      "v": 55,
+      "cableId": "ter-grand-est-seg-7",
+      "polyIndex": 0,
+      "distKm": 36.8,
+      "latencyMs": 18,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 55,
+      "v": 166,
+      "cableId": "ter-grand-est-seg-8",
+      "polyIndex": 0,
+      "distKm": 22.1,
+      "latencyMs": 11,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 166,
+      "v": 15,
+      "cableId": "ter-grand-est-seg-9",
+      "polyIndex": 0,
+      "distKm": 42.2,
+      "latencyMs": 20,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 15,
+      "v": 78,
+      "cableId": "ter-grand-est-seg-10",
+      "polyIndex": 0,
+      "distKm": 124.5,
+      "latencyMs": 59,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 9,
+      "v": 103,
+      "cableId": "lyria-geneve-seg-1",
+      "polyIndex": 0,
+      "distKm": 56.9,
+      "latencyMs": 27,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 103,
+      "v": 104,
+      "cableId": "lyria-geneve-seg-2",
+      "polyIndex": 0,
+      "distKm": 48.2,
+      "latencyMs": 23,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 104,
+      "v": 76,
+      "cableId": "lyria-geneve-seg-3",
+      "polyIndex": 0,
+      "distKm": 27,
+      "latencyMs": 13,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 76,
+      "v": 106,
+      "cableId": "lyria-geneve-seg-4",
+      "polyIndex": 0,
+      "distKm": 31.6,
+      "latencyMs": 15,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 106,
+      "v": 105,
+      "cableId": "lyria-geneve-seg-5",
+      "polyIndex": 0,
+      "distKm": 8.1,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 21,
+      "v": 77,
+      "cableId": "lyria-lausanne-seg-1",
+      "polyIndex": 0,
+      "distKm": 156.6,
+      "latencyMs": 75,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 77,
+      "v": 76,
+      "cableId": "lyria-lausanne-seg-2",
+      "polyIndex": 0,
+      "distKm": 52.5,
+      "latencyMs": 38,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 9,
+      "v": 31,
+      "cableId": "ter-aura-seg-1",
+      "polyIndex": 0,
+      "distKm": 94.3,
+      "latencyMs": 82,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 31,
+      "v": 110,
+      "cableId": "ter-aura-seg-2",
+      "polyIndex": 0,
+      "distKm": 98.8,
+      "latencyMs": 47,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 110,
+      "v": 111,
+      "cableId": "ter-aura-seg-3",
+      "polyIndex": 0,
+      "distKm": 71.9,
+      "latencyMs": 34,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 9,
+      "v": 32,
+      "cableId": "savoie-annecy-seg-1",
+      "polyIndex": 0,
+      "distKm": 90.9,
+      "latencyMs": 52,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 32,
+      "v": 109,
+      "cableId": "savoie-annecy-seg-2",
+      "polyIndex": 0,
+      "distKm": 75.8,
+      "latencyMs": 36,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 109,
+      "v": 108,
+      "cableId": "savoie-annecy-seg-3",
+      "polyIndex": 0,
+      "distKm": 106.7,
+      "latencyMs": 51,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 108,
+      "v": 33,
+      "cableId": "savoie-annecy-seg-4",
+      "polyIndex": 0,
+      "distKm": 62,
+      "latencyMs": 30,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 33,
+      "v": 107,
+      "cableId": "savoie-annecy-seg-5",
+      "polyIndex": 0,
+      "distKm": 47.1,
+      "latencyMs": 22,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 11,
+      "v": 117,
+      "cableId": "sillon-alpin-sud-seg-1",
+      "polyIndex": 0,
+      "distKm": 25.2,
+      "latencyMs": 12,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 117,
+      "v": 110,
+      "cableId": "sillon-alpin-sud-seg-2",
+      "polyIndex": 0,
+      "distKm": 131.2,
+      "latencyMs": 62,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 110,
+      "v": 112,
+      "cableId": "sillon-alpin-sud-seg-3",
+      "polyIndex": 0,
+      "distKm": 118.5,
+      "latencyMs": 56,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 112,
+      "v": 22,
+      "cableId": "sillon-alpin-sud-seg-4",
+      "polyIndex": 0,
+      "distKm": 9.8,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 22,
+      "v": 31,
+      "cableId": "sillon-alpin-sud-seg-5",
+      "polyIndex": 0,
+      "distKm": 65,
+      "latencyMs": 31,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 31,
+      "v": 32,
+      "cableId": "sillon-alpin-sud-seg-6",
+      "polyIndex": 0,
+      "distKm": 47.8,
+      "latencyMs": 23,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 32,
+      "v": 33,
+      "cableId": "sillon-alpin-sud-seg-7",
+      "polyIndex": 0,
+      "distKm": 41.9,
+      "latencyMs": 20,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 33,
+      "v": 76,
+      "cableId": "sillon-alpin-sud-seg-8",
+      "polyIndex": 0,
+      "distKm": 34.6,
+      "latencyMs": 16,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 9,
+      "v": 34,
+      "cableId": "lyon-st-etienne-seg-1",
+      "polyIndex": 0,
+      "distKm": 53.3,
+      "latencyMs": 25,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 34,
+      "v": 96,
+      "cableId": "lyon-st-etienne-seg-2",
+      "polyIndex": 0,
+      "distKm": 61.5,
+      "latencyMs": 29,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 96,
+      "v": 95,
+      "cableId": "lyon-st-etienne-seg-3",
+      "polyIndex": 0,
+      "distKm": 71.4,
+      "latencyMs": 34,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 95,
+      "v": 94,
+      "cableId": "lyon-st-etienne-seg-4",
+      "polyIndex": 0,
+      "distKm": 65.7,
+      "latencyMs": 31,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 94,
+      "v": 27,
+      "cableId": "lyon-st-etienne-seg-5",
+      "polyIndex": 0,
+      "distKm": 39.9,
+      "latencyMs": 19,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 68,
+      "v": 97,
+      "cableId": "massif-central-sud-ouest-seg-1",
+      "polyIndex": 0,
+      "distKm": 86.5,
+      "latencyMs": 41,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 97,
+      "v": 71,
+      "cableId": "massif-central-sud-ouest-seg-2",
+      "polyIndex": 0,
+      "distKm": 74.8,
+      "latencyMs": 36,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 71,
+      "v": 85,
+      "cableId": "massif-central-sud-ouest-seg-3",
+      "polyIndex": 0,
+      "distKm": 127.1,
+      "latencyMs": 61,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 85,
+      "v": 87,
+      "cableId": "massif-central-sud-ouest-seg-4",
+      "polyIndex": 0,
+      "distKm": 144,
+      "latencyMs": 69,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 87,
+      "v": 86,
+      "cableId": "massif-central-sud-ouest-seg-5",
+      "polyIndex": 0,
+      "distKm": 66.6,
+      "latencyMs": 32,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 86,
+      "v": 84,
+      "cableId": "massif-central-sud-ouest-seg-6",
+      "polyIndex": 0,
+      "distKm": 126.2,
+      "latencyMs": 60,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 84,
+      "v": 83,
+      "cableId": "massif-central-sud-ouest-seg-7",
+      "polyIndex": 0,
+      "distKm": 61.3,
+      "latencyMs": 29,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 83,
+      "v": 18,
+      "cableId": "massif-central-sud-ouest-seg-8",
+      "polyIndex": 0,
+      "distKm": 67.1,
+      "latencyMs": 32,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 19,
+      "v": 82,
+      "cableId": "corse-cfc-seg-1",
+      "polyIndex": 0,
+      "distKm": 215.6,
+      "latencyMs": 103,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 82,
+      "v": 81,
+      "cableId": "corse-cfc-seg-2",
+      "polyIndex": 0,
+      "distKm": 105.9,
+      "latencyMs": 50,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 0,
+      "v": 3,
+      "cableId": "interco-paris-seg-1",
+      "polyIndex": 0,
+      "distKm": 4,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 3,
+      "v": 1,
+      "cableId": "interco-paris-seg-2",
+      "polyIndex": 0,
+      "distKm": 4,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 1,
+      "v": 5,
+      "cableId": "interco-paris-seg-3",
+      "polyIndex": 0,
+      "distKm": 4,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 5,
+      "v": 2,
+      "cableId": "interco-paris-seg-4",
+      "polyIndex": 0,
+      "distKm": 4,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    },
+    {
+      "u": 2,
+      "v": 4,
+      "cableId": "interco-paris-seg-5",
+      "polyIndex": 0,
+      "distKm": 4,
+      "latencyMs": 6,
+      "kind": "terrestrial",
+      "isPrimaryCable": false
+    }
+  ]
+}

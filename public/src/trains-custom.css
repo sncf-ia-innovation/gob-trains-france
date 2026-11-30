@@ -1,0 +1,130 @@
+/* ==========================================================================
+   GOB TRAINS FRANCE — Feuille de style légère (/src/trains-custom.css)
+   100% respectueuse du design system natif gob.uixninja.com (index-BnN7Hcyk.css)
+   ========================================================================== */
+
+:root {
+  --gob-sncf-bg: #0a0b0d;
+  --gob-sncf-text: #eef1f6;
+  --gob-sncf-accent: #52b2ff;
+}
+
+/* Masquage de sécurité de tout ancien conteneur flottant parasite */
+#sncf-rail-hud-top,
+#gob-trains-live-canvas,
+#trains-live-canvas,
+#sncf-train-card,
+#sncf-train-tooltip,
+#sncf-station-drawer,
+#sncf-hud-root {
+  display: none !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+/* ==========================================================================
+   Grille compacte 3×2 des logos officiels dans le dock natif (.global-dock)
+   Aucun chevauchement avec le callout de la gare sur le globe
+   ========================================================================== */
+
+.global-dock .branched-menu__scroll {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.global-dock .branched-menu__tree {
+  height: auto !important;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  padding: 6px 0 2px 0 !important;
+}
+
+.global-dock .branched-menu__lines {
+  display: none !important;
+}
+
+.global-dock .branched-menu__row {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  height: 38px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(238, 241, 246, 0.08);
+  border-radius: 10px;
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.global-dock .branched-menu__row:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(238, 241, 246, 0.2);
+}
+
+.global-dock .branched-menu__row[data-active="true"] {
+  background: rgba(82, 178, 255, 0.16);
+  border-color: rgba(82, 178, 255, 0.55);
+  box-shadow: 0 0 16px rgba(82, 178, 255, 0.22);
+}
+
+.global-dock .branched-menu__item-trigger {
+  width: 100% !important;
+  height: 100% !important;
+  padding: 6px 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+  min-width: 0 !important;
+}
+
+.gob-brand-logo-only {
+  height: 19px;
+  max-width: 82px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  filter: brightness(1.05) contrast(1.05);
+  transition: transform 0.18s ease, filter 0.18s ease;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.global-dock .branched-menu__row[data-brand-id] .branched-menu__icon,
+.global-dock .branched-menu__row:has(.gob-brand-logo-only) .branched-menu__icon {
+  display: none !important;
+}
+
+.global-dock .branched-menu__row[data-brand-id] .branched-menu__label,
+.global-dock .branched-menu__row:has(.gob-brand-logo-only) .branched-menu__label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-size: 0;
+  overflow: visible;
+}
+
+.global-dock .branched-menu__row:hover .gob-brand-logo-only,
+.global-dock .branched-menu__item-trigger:focus-visible .gob-brand-logo-only,
+.global-dock .branched-menu__row[data-active="true"] .gob-brand-logo-only {
+  transform: scale(1.06);
+  filter: brightness(1.18) contrast(1.08) drop-shadow(0 0 8px rgba(116, 206, 255, 0.38));
+}
+
+/* Évite que la bulle spatiale d'une gare du Sud-Est ne déborde sous les chiffres du dock de droite */
+.node-callout-root {
+  display: none !important;
+}
+
+.spatial-callout-layer {
+  z-index: 4 !important;
+}
+
+.hud-layer {
+  z-index: 10 !important;
+}
