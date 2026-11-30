@@ -937,25 +937,13 @@ function processCountryBorders() {
     outFloats.push(x0, y0, z0, w, x1, y1, z1, w);
   }
 
-  // Ajout des segments haute précision de la France métropolitaine et de la Corse
-  const franceBorderSegments = [
-    ...subdividePolylineLonLat(FRANCE_METROPOLE_POLYGON, false, 0.14),
-    ...subdividePolylineLonLat(FRANCE_CORSE_POLYGON, false, 0.12),
-  ];
-
-  for (const [[lon0, lat0], [lon1, lat1]] of franceBorderSegments) {
-    const [x0, y0, z0] = latLonToVec3(lat0, lon0, GLOBE_RADIUS);
-    const [x1, y1, z1] = latLonToVec3(lat1, lon1, GLOBE_RADIUS);
-    outFloats.push(x0, y0, z0, 1.0, x1, y1, z1, 1.0);
-  }
-
   const finalArray = new Float32Array(outFloats);
   const outBuf = Buffer.from(finalArray.buffer);
   fs.writeFileSync(path.join(OUT_GLOBE_DIR, "country-borders.bin"), outBuf);
 
   return {
     originalSegments: srcSegmentCount,
-    addedFranceSegments: franceBorderSegments.length,
+    addedFranceSegments: 0,
     totalSegments: finalArray.length / 8,
     byteLength: outBuf.byteLength,
   };
